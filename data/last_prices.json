@@ -330,7 +330,7 @@
         "in_stock": true
       },
       "Đak Sport|KI4542": {
-        "price": 13369.0,
+        "price": 12319.0,
         "currency": "RSD",
         "store_url": "https://www.djaksport.com/adidas-patike-adizero-evo-sl-woven-m-za-muskarce-ki4542",
         "in_stock": true
@@ -342,7 +342,7 @@
         "in_stock": true
       },
       "Đak Sport|JP7149": {
-        "price": 12599.0,
+        "price": 12319.0,
         "currency": "RSD",
         "store_url": "https://www.djaksport.com/adidas-patike-adizero-evo-sl-za-muskarce-jp7149",
         "in_stock": true
@@ -1030,13 +1030,13 @@
         "price": 15199.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70074159-hoka-rocket-x-3",
-        "in_stock": true
+        "in_stock": false
       },
       "Run'n'more|1168724-NZS": {
         "price": 15199.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69786892-hoka-patike-rocket-x-3",
-        "in_stock": true
+        "in_stock": false
       },
       "Sportvision|1168724-BNNN": {
         "price": 23999.0,
@@ -1225,10 +1225,10 @@
     "in_stock": false
   },
   "https://www.amazon.de/dp/B0F9QTJ6HN": {
-    "price": 218.22,
+    "price": 236.21,
     "currency": "EUR",
     "name": "Hoka Herren Mach X 3Laufschuh",
-    "in_stock": false
+    "in_stock": true
   },
   "https://www.amazon.de/dp/B0F9QY49NM": {
     "price": 199.78,
