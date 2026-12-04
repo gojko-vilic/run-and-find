@@ -454,7 +454,7 @@
         "in_stock": false
       },
       "Buzz|IR7550-030": {
-        "price": 18999.0,
+        "price": 17099.0,
         "currency": "RSD",
         "store_url": "https://www.buzzsneakers.rs/patike/363265-nike-patike-vomero-plus",
         "in_stock": true
@@ -747,7 +747,7 @@
       "Run'n'more|IV6292-451": {
         "price": 14999.0,
         "currency": "RSD",
-        "store_url": "https://www.runnmore.com/patike/69812630-nike-patike-pegasus-42",
+        "store_url": "https://www.runnmore.com/patike/69812630-nike-patike-air-zoom-pegasus-42",
         "in_stock": true
       },
       "Sportvision|IB1873-102": {
@@ -1147,19 +1147,19 @@
     }
   },
   "https://www.amazon.de/dp/B0F82S1DNL": {
-    "price": 143.5,
+    "price": 125.77,
     "currency": "EUR",
     "name": "adidas Performance Adizero EVO SL Lightstrikepro Laufschuh Herren",
     "in_stock": true
   },
   "https://www.amazon.de/dp/B0GD2VF4YN": {
-    "price": 324.12,
+    "price": 323.28,
     "currency": "EUR",
     "name": "PUMA Deviate Nitro 4 Herren-Laufschuhe",
     "in_stock": true
   },
   "https://www.amazon.de/dp/B0GD2KPSM6": {
-    "price": 324.12,
+    "price": 323.28,
     "currency": "EUR",
     "name": "PUMA Deviate Nitro 4 Herren-Laufschuhe",
     "in_stock": true
@@ -1198,16 +1198,16 @@
     "price": 217.45,
     "currency": "EUR",
     "name": "New Balance Herren FuelCell Supercomp Elite V5Laufschuh",
-    "in_stock": true
+    "in_stock": false
   },
   "https://www.amazon.de/dp/B0DN3Q5B49": {
-    "price": 145.69,
+    "price": 145.32,
     "currency": "EUR",
     "name": "HOKA Herren Laufschuhe",
     "in_stock": true
   },
   "https://www.amazon.de/dp/B0DN3TBCGX": {
-    "price": 136.21,
+    "price": 135.86,
     "currency": "EUR",
     "name": "HOKA Herren Laufschuhe",
     "in_stock": true
@@ -1266,7 +1266,7 @@
     }
   },
   "https://www.amazon.de/dp/B0GJNX2J7J": {
-    "price": 195.64,
+    "price": 195.14,
     "currency": "EUR",
     "name": "Mizuno Herren Laufschuh Wave Horizon 9 - J1GC2626",
     "in_stock": true
@@ -1289,12 +1289,6 @@
     "name": "SUUNTO Race 2 GPS-Sportuhr, 1,5-Zoll-AMOLED-Display, 115+ Sportmodi",
     "in_stock": true
   },
-  "https://www.amazon.de/dp/B0GJNG4SRL": {
-    "price": 162.2,
-    "currency": "EUR",
-    "name": "Mizuno Herren Laufschuh Wave Horizon 9 - J1GC2626",
-    "in_stock": true
-  },
   "https://www.amazon.de/dp/B0DNNTQSLR": {
     "price": 150.62,
     "currency": "EUR",
@@ -1302,13 +1296,13 @@
     "in_stock": false
   },
   "https://www.amazon.de/dp/B0GWZNDHLG": {
-    "price": 169.64,
+    "price": 169.2,
     "currency": "EUR",
     "name": "Nike Vaporfly 4 Herren Straßenrennschuhe (Barely Green/Volt Tint/Sapphire/Black Spruce)",
     "in_stock": true
   },
   "https://www.amazon.de/dp/B0GWZLWDF9": {
-    "price": 169.64,
+    "price": 169.2,
     "currency": "EUR",
     "name": "Nike Vaporfly 4 Herren Straßenrennschuhe (Barely Green/Volt Tint/Sapphire/Black Spruce)",
     "in_stock": true
