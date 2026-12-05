@@ -759,7 +759,7 @@
       "Run'n'more|IB1873-008": {
         "price": 17999.0,
         "currency": "RSD",
-        "store_url": "https://www.runnmore.com/patike/69814205-nike-patike-pegasus-42",
+        "store_url": "https://www.runnmore.com/patike/69814205-nike-patike-air-zoom-pegasus-42",
         "in_stock": true
       },
       "Sportvision|IB1873-008": {
@@ -777,7 +777,7 @@
       "Run'n'more|IB1873-006": {
         "price": 17999.0,
         "currency": "RSD",
-        "store_url": "https://www.runnmore.com/patike/69817579-nike-patike-pegasus-42",
+        "store_url": "https://www.runnmore.com/patike/69817579-nike-patike-air-zoom-pegasus-42",
         "in_stock": true
       },
       "Sportvision|IB1873-006": {
@@ -976,7 +976,7 @@
         "in_stock": false
       },
       "Sportvision|1162030-BBLC": {
-        "price": 14999.0,
+        "price": 11999.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70069632-hoka-clifton-10",
         "in_stock": false
@@ -991,7 +991,7 @@
         "price": 14999.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69784557-hoka-patike-clifton-10",
-        "in_stock": true
+        "in_stock": false
       },
       "Run'n'more|1162030-PTYG": {
         "price": 14999.0,
@@ -1329,7 +1329,7 @@
     "price": 35990.0,
     "currency": "RSD",
     "name": "Wellensteyn - Crna muška jakna",
-    "in_stock": false
+    "in_stock": true
   },
   "https://www.fashionandfriends.com/rs/wellensteyn-crna-muska-jakna-wemolm-719-sw/": {
     "price": 35990.0,
