@@ -29,6 +29,23 @@ sizes:
     puma: ['44', '44.5']
     mizuno: ['44', '44.5']
 
+# Deal finder (deals.py). Unlike the products below, no listing is named here:
+# Amazon.de's shoe search is read for each brand, and every model selling at
+# least min_discount percent under its standard price is reported — once, when
+# it first qualifies, in whatever sizes and colours it comes. The standard
+# price is the highest a model has been seen at: the list price Amazon quotes
+# for it (UVP), a dearer colour or size in the same results, or an earlier run
+# (remembered in data/deals.json). Each brand costs up to max_pages requests a
+# run, and Amazon blocks a runner that asks too much, so add brands sparingly.
+# A brand is spelled the way Amazon's own brand filter spells it.
+deals:
+  min_discount: 40
+  max_pages: 4
+  brands:
+    - Camper
+    - Steve Madden
+    - Dr. Martens
+
 products:
   # ── Existing tracked shoes ────────────────────────────────────────────────
 

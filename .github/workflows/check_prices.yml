@@ -34,20 +34,32 @@ jobs:
           CHAT_ID: ${{ secrets.CHAT_ID }}
         run: python checker.py
 
+      # After the price check, so that Amazon blocking the brand searches
+      # cannot cost a tracked price; and never fatal, so the prices above are
+      # committed whatever happens here.
+      - name: Find shoe deals
+        continue-on-error: true
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          CHAT_ID: ${{ secrets.CHAT_ID }}
+        run: python deals.py
+
       - name: Commit updated prices
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           BRANCH="${GITHUB_REF_NAME:-$(git rev-parse --abbrev-ref HEAD)}"
-          # The checker regenerates last_prices.json in full, so the copy we
-          # just produced always wins. Rebasing it against the remote can only
+          # The run regenerates its data files in full, so the copies we just
+          # produced always win. Rebasing them against the remote can only
           # manufacture conflicts and strand the runner mid-rebase, so sync to
-          # the remote tip and re-apply our copy on top instead.
-          cp data/last_prices.json "${RUNNER_TEMP:-/tmp}/last_prices.json"
+          # the remote tip and re-apply our copies on top instead.
+          KEEP="${RUNNER_TEMP:-/tmp}/data"
+          mkdir -p "$KEEP"
+          cp data/*.json "$KEEP/"
           git fetch --quiet origin "$BRANCH"
           git reset --quiet --hard "origin/$BRANCH"
-          cp "${RUNNER_TEMP:-/tmp}/last_prices.json" data/last_prices.json
-          git add data/last_prices.json
+          cp "$KEEP"/*.json data/
+          git add data/*.json
           if git diff --staged --quiet; then
             echo "No price changes to commit"
             exit 0
