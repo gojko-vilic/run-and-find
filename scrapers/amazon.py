@@ -55,6 +55,15 @@ _TLD_CURRENCY = {
     "amazon.co.uk": "GBP",
 }
 
+# A second wall, served once the first has been ignored or the requests keep
+# coming: a page that is only a script, which asks the browser to compute an
+# answer and post it back. There is no form to replay, so it cannot be cleared
+# here — and asking again only confirms the verdict.
+_SCRIPT_CHALLENGE = "triggerInterstitialChallenge"
+
+# How a search result writes its currency, next to the amount
+_CURRENCY_SYMBOLS = {"€": "EUR", "$": "USD", "£": "GBP"}
+
 # Tried in order; first match wins
 _PRICE_SELECTORS = [
     ".priceToPay",  # primary — JS-free current price
@@ -168,6 +177,12 @@ class AmazonScraper(BaseScraper):
                 "Sec-Fetch-User": "?1",
             }
         )
+        # Amazon picks a display currency per session and does not always
+        # pick the storefront's own: amazon.de has quoted dollars. The price is
+        # recorded in the storefront's currency, so ask for exactly that — this
+        # is the cookie its own currency setting writes.
+        if host in _TLD_CURRENCY:
+            session.cookies.set("i18n-prefs", _TLD_CURRENCY[host], domain=f".{host}", path="/")
         cls._sessions[host] = session
         return session
 
@@ -318,10 +333,69 @@ class AmazonScraper(BaseScraper):
         return selected, sizes
 
     @staticmethod
+    def search_results(soup) -> list[dict]:
+        """The products on a search page, as Amazon prices them there.
+
+        Each is {"asin", "title", "price", "list_price", "currency"}: the
+        variant Amazon chose to show for the listing, its price, and the
+        crossed-out one beside it (the maker's "UVP" or Amazon's own "Statt"),
+        None when the result is at its normal price. A result with no price is
+        one nobody sells right now and is left out.
+        """
+        if soup.select_one("#search") is None:
+            raise ScrapingError("Amazon did not answer with a search page")
+
+        results = []
+        for item in soup.select('div[data-component-type="s-search-result"][data-asin]'):
+            # Other prices sit in the result too (a faster-delivery offer, used
+            # copies); the listing's own is the one in the price block.
+            block = item.select_one('[data-cy="price-recipe"]')
+            price = block.select_one(".a-price:not(.a-text-price) .a-offscreen") if block else None
+            if price is None:
+                continue
+            listed = block.select_one(".a-price.a-text-price .a-offscreen")
+            # Brand and model are separate headings
+            title = " ".join(
+                h.get_text(" ", strip=True) for h in item.select('[data-cy="title-recipe"] h2')
+            )
+            try:
+                results.append(
+                    {
+                        "asin": item["data-asin"],
+                        "title": re.sub(r"\s+", " ", title).strip(),
+                        "price": BaseScraper.parse_price(price.get_text()),
+                        "list_price": (
+                            BaseScraper.parse_price(listed.get_text()) if listed else None
+                        ),
+                        "currency": AmazonScraper._currency(price.get_text()),
+                    }
+                )
+            except ValueError:
+                continue
+        return results
+
+    @staticmethod
+    def _currency(price_text: str) -> str:
+        unit = re.sub(r"[\d.,\s]", "", price_text)
+        return _CURRENCY_SYMBOLS.get(unit, unit)
+
+    @staticmethod
+    def search_has_next(soup) -> bool:
+        """Whether the search goes on: the last page shows "next" disabled."""
+        return soup.select_one("a.s-pagination-next") is not None
+
+    @staticmethod
     def ship_to_location(soup) -> str:
         """The delivery location Amazon rendered the page for, as shown in the header."""
         tag = soup.select_one("#glow-ingress-line2")
         return tag.get_text(strip=True) if tag else ""
+
+    @classmethod
+    def _drop_session(cls, url: str) -> None:
+        """Forget a burned session so the next request starts clean."""
+        host = cls._host(url)
+        cls._sessions.pop(host, None)
+        cls._located_hosts.discard(host)
 
     def _fetch_page(self, session: requests.Session, url: str) -> BeautifulSoup:
         """One page through the bot wall and throttling retries."""
@@ -338,6 +412,10 @@ class AmazonScraper(BaseScraper):
                 continue
             resp.raise_for_status()
 
+            if _SCRIPT_CHALLENGE in resp.text:
+                self._drop_session(url)
+                raise BotBlockedError(f"Amazon served a script challenge for {url}")
+
             soup = BeautifulSoup(resp.text, "lxml")
             form = self._bot_wall_form(soup)
             if form is None:
@@ -348,10 +426,7 @@ class AmazonScraper(BaseScraper):
                 raise BotBlockedError(f"Amazon served an unsolvable captcha for {url}")
 
         if blocked:
-            # Drop the burned session so the next product starts clean
-            host = self._host(url)
-            self._sessions.pop(host, None)
-            self._located_hosts.discard(host)
+            self._drop_session(url)
             raise BotBlockedError(
                 f"Amazon kept blocking {url} after {self._MAX_ATTEMPTS} attempts"
             )
