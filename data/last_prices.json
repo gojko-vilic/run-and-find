@@ -81,7 +81,7 @@
         "in_stock": false
       },
       "Sportvision|1013A162-400": {
-        "price": 22399.0,
+        "price": 31999.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70088219-asics-metaspeed-sky-tokyo",
         "in_stock": false
@@ -912,7 +912,7 @@
         "in_stock": true
       },
       "Sportvision|IQ0666-500": {
-        "price": 15399.0,
+        "price": 21999.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70149590-nike-zoom-fly-6-rsg",
         "in_stock": true
@@ -1080,7 +1080,7 @@
         "in_stock": false
       },
       "Sportvision|1168720-NZS": {
-        "price": 14399.0,
+        "price": 17999.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70074139-hoka-mach-x-3",
         "in_stock": false
@@ -1147,19 +1147,19 @@
     }
   },
   "https://www.amazon.de/dp/B0F82S1DNL": {
-    "price": 146.64,
+    "price": 135.0,
     "currency": "EUR",
     "name": "adidas Performance Adizero EVO SL Lightstrikepro Laufschuh Herren",
     "in_stock": true
   },
   "https://www.amazon.de/dp/B0GD2VF4YN": {
-    "price": 323.73,
+    "price": 298.04,
     "currency": "EUR",
     "name": "PUMA Deviate Nitro 4 Herren-Laufschuhe",
     "in_stock": true
   },
   "https://www.amazon.de/dp/B0GD2KPSM6": {
-    "price": 323.73,
+    "price": 298.04,
     "currency": "EUR",
     "name": "PUMA Deviate Nitro 4 Herren-Laufschuhe",
     "in_stock": true
@@ -1189,7 +1189,7 @@
     "in_stock": false
   },
   "https://www.amazon.de/dp/B0F4LZPZH2": {
-    "price": 217.19,
+    "price": 199.95,
     "currency": "EUR",
     "name": "New Balance Herren FuelCell Supercomp Elite V5Laufschuh",
     "in_stock": true
@@ -1201,13 +1201,13 @@
     "in_stock": false
   },
   "https://www.amazon.de/dp/B0DN3Q5B49": {
-    "price": 145.52,
+    "price": 133.97,
     "currency": "EUR",
     "name": "HOKA Herren Laufschuhe",
     "in_stock": true
   },
   "https://www.amazon.de/dp/B0DN3TBCGX": {
-    "price": 136.05,
+    "price": 125.25,
     "currency": "EUR",
     "name": "HOKA Herren Laufschuhe",
     "in_stock": true
@@ -1240,7 +1240,7 @@
     "name": "Mizuno WAVE HORIZON 9",
     "offers": {
       "Sportvision|J1GC262651": {
-        "price": 15399.0,
+        "price": 21999.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70144884-mizuno-wave-skyrise-7",
         "in_stock": true
@@ -1266,7 +1266,7 @@
     }
   },
   "https://www.amazon.de/dp/B0GJNX2J7J": {
-    "price": 195.41,
+    "price": 179.9,
     "currency": "EUR",
     "name": "Mizuno Herren Laufschuh Wave Horizon 9 - J1GC2626",
     "in_stock": true
@@ -1296,13 +1296,13 @@
     "in_stock": false
   },
   "https://www.amazon.de/dp/B0GWZNDHLG": {
-    "price": 169.44,
+    "price": 155.99,
     "currency": "EUR",
     "name": "Nike Vaporfly 4 Herren Straßenrennschuhe (Barely Green/Volt Tint/Sapphire/Black Spruce)",
     "in_stock": true
   },
   "https://www.amazon.de/dp/B0GWZLWDF9": {
-    "price": 169.44,
+    "price": 155.99,
     "currency": "EUR",
     "name": "Nike Vaporfly 4 Herren Straßenrennschuhe (Barely Green/Volt Tint/Sapphire/Black Spruce)",
     "in_stock": true
