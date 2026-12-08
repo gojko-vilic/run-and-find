@@ -104,7 +104,7 @@
         "in_stock": false
       },
       "Sportvision|1013A170-400": {
-        "price": 20299.0,
+        "price": 28999.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70084840-asics-megablast",
         "in_stock": false
@@ -116,7 +116,7 @@
         "in_stock": true
       },
       "Sportvision|1013A170-101": {
-        "price": 20299.0,
+        "price": 28999.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70149994-asics-megablast",
         "in_stock": true
@@ -219,7 +219,7 @@
         "price": 17599.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69813799-adidas-patike-adizero-evo-sl",
-        "in_stock": false
+        "in_stock": true
       },
       "Sportvision|KI4542": {
         "price": 12319.0,
@@ -400,7 +400,7 @@
         "in_stock": true
       },
       "Sportvision|HV8150-111": {
-        "price": 16449.0,
+        "price": 23499.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70090525-nike-vomero-plus",
         "in_stock": true
@@ -454,7 +454,7 @@
         "in_stock": false
       },
       "Buzz|IR7550-030": {
-        "price": 18999.0,
+        "price": 15199.0,
         "currency": "RSD",
         "store_url": "https://www.buzzsneakers.rs/patike/363265-nike-patike-vomero-plus",
         "in_stock": true
@@ -514,7 +514,7 @@
         "in_stock": true
       },
       "Sportvision|HV8150-300": {
-        "price": 16449.0,
+        "price": 23499.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70059920-nike-vomero-plus",
         "in_stock": false
@@ -650,7 +650,7 @@
         "in_stock": true
       },
       "Sportvision|HF6414-300": {
-        "price": 16099.0,
+        "price": 18399.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70083330-nike-zoomx-vaporfly-next-4",
         "in_stock": true
@@ -662,7 +662,7 @@
         "in_stock": true
       },
       "Sportvision|IM8068-999": {
-        "price": 16799.0,
+        "price": 19199.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70067460-nike-vaporfly-4",
         "in_stock": true
@@ -674,7 +674,7 @@
         "in_stock": true
       },
       "Sportvision|HF6414-800": {
-        "price": 16799.0,
+        "price": 19199.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70077310-nike-zoomx-vaporfly-4",
         "in_stock": true
@@ -721,7 +721,7 @@
         "in_stock": true
       },
       "Sportvision|IW2349-001": {
-        "price": 13649.0,
+        "price": 19499.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70098923-nike-air-zoom-pegasus-42",
         "in_stock": true
@@ -763,7 +763,7 @@
         "in_stock": true
       },
       "Sportvision|IB1873-008": {
-        "price": 12599.0,
+        "price": 17999.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70094405-nike-pegasus-42",
         "in_stock": true
@@ -781,13 +781,13 @@
         "in_stock": true
       },
       "Sportvision|IB1873-006": {
-        "price": 12599.0,
+        "price": 17999.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70097055-nike-pegasus-42",
         "in_stock": true
       },
       "Sportvision|IB1873-702": {
-        "price": 9799.0,
+        "price": 11199.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70086201-nike-air-zoom-pegasus-42",
         "in_stock": false
@@ -864,7 +864,7 @@
         "in_stock": true
       },
       "Sportvision|FN8454-404": {
-        "price": 15399.0,
+        "price": 21999.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70092917-nike-zoom-fly-6",
         "in_stock": true
@@ -882,7 +882,7 @@
         "in_stock": true
       },
       "Sportvision|IU5066-068": {
-        "price": 16449.0,
+        "price": 23499.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70100551-nike-zoom-fly-6",
         "in_stock": false
@@ -976,7 +976,7 @@
         "in_stock": false
       },
       "Sportvision|1162030-BBLC": {
-        "price": 11999.0,
+        "price": 14999.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70069632-hoka-clifton-10",
         "in_stock": false
@@ -1039,7 +1039,7 @@
         "in_stock": false
       },
       "Sportvision|1168724-BNNN": {
-        "price": 23999.0,
+        "price": 29999.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70149938-hoka-rocket-x-3",
         "in_stock": true
@@ -1080,13 +1080,13 @@
         "in_stock": false
       },
       "Sportvision|1168720-NZS": {
-        "price": 17999.0,
+        "price": 14399.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70074139-hoka-mach-x-3",
         "in_stock": false
       },
       "Sportvision|1168720-CRYV": {
-        "price": 19199.0,
+        "price": 23999.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70149903-hoka-m-mach-x-3",
         "in_stock": true
@@ -1127,7 +1127,7 @@
         "in_stock": false
       },
       "Sportvision|1171927-CRBN": {
-        "price": 26399.0,
+        "price": 32999.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70149917-hoka-cielo-x13-0",
         "in_stock": true
@@ -1201,7 +1201,7 @@
     "in_stock": false
   },
   "https://www.amazon.de/dp/B0DN3Q5B49": {
-    "price": 133.97,
+    "price": 125.2,
     "currency": "EUR",
     "name": "HOKA Herren Laufschuhe",
     "in_stock": true
@@ -1299,13 +1299,13 @@
     "price": 155.99,
     "currency": "EUR",
     "name": "Nike Vaporfly 4 Herren Straßenrennschuhe (Barely Green/Volt Tint/Sapphire/Black Spruce)",
-    "in_stock": true
+    "in_stock": false
   },
   "https://www.amazon.de/dp/B0GWZLWDF9": {
     "price": 155.99,
     "currency": "EUR",
     "name": "Nike Vaporfly 4 Herren Straßenrennschuhe (Barely Green/Volt Tint/Sapphire/Black Spruce)",
-    "in_stock": true
+    "in_stock": false
   },
   "https://www.amazon.de/dp/B0F4LTD5S5": {
     "price": null,
