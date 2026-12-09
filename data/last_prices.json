@@ -186,10 +186,10 @@
     "name": "Adidas ADIZERO EVO SL",
     "offers": {
       "Sportvision|KJ2521": {
-        "price": 12319.0,
+        "price": 17599.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70092400-adidas-adizero-evo-sl",
-        "in_stock": false
+        "in_stock": true
       },
       "Intersport|JH6206": {
         "price": 14079.0,
@@ -1156,13 +1156,13 @@
     "price": 298.04,
     "currency": "EUR",
     "name": "PUMA Deviate Nitro 4 Herren-Laufschuhe",
-    "in_stock": true
+    "in_stock": false
   },
   "https://www.amazon.de/dp/B0GD2KPSM6": {
     "price": 298.04,
     "currency": "EUR",
     "name": "PUMA Deviate Nitro 4 Herren-Laufschuhe",
-    "in_stock": true
+    "in_stock": false
   },
   "https://www.amazon.de/dp/B0GJ7MF13F": {
     "price": 370.84,
@@ -1192,7 +1192,7 @@
     "price": 199.95,
     "currency": "EUR",
     "name": "New Balance Herren FuelCell Supercomp Elite V5Laufschuh",
-    "in_stock": true
+    "in_stock": false
   },
   "https://www.amazon.de/dp/B0F4LNT5PY": {
     "price": 217.45,
@@ -1204,13 +1204,13 @@
     "price": 125.2,
     "currency": "EUR",
     "name": "HOKA Herren Laufschuhe",
-    "in_stock": true
+    "in_stock": false
   },
   "https://www.amazon.de/dp/B0DN3TBCGX": {
     "price": 125.25,
     "currency": "EUR",
     "name": "HOKA Herren Laufschuhe",
-    "in_stock": true
+    "in_stock": false
   },
   "https://www.amazon.de/dp/B0DN59MLGZ": {
     "price": null,
@@ -1225,16 +1225,16 @@
     "in_stock": false
   },
   "https://www.amazon.de/dp/B0F9QTJ6HN": {
-    "price": 235.26,
+    "price": 217.04,
     "currency": "EUR",
     "name": "Hoka Herren Mach X 3Laufschuh",
-    "in_stock": false
+    "in_stock": true
   },
   "https://www.amazon.de/dp/B0F9QY49NM": {
-    "price": 199.78,
+    "price": 223.7,
     "currency": "EUR",
     "name": "Hoka Herren Mach X 3Laufschuh",
-    "in_stock": false
+    "in_stock": true
   },
   "https://trebapatike.rs/sr/mizuno-wave-horizon-9": {
     "name": "Mizuno WAVE HORIZON 9",
@@ -1269,7 +1269,7 @@
     "price": 179.9,
     "currency": "EUR",
     "name": "Mizuno Herren Laufschuh Wave Horizon 9 - J1GC2626",
-    "in_stock": true
+    "in_stock": false
   },
   "https://www.amazon.com/dp/B0F9Z1DQXH": {
     "price": null,
