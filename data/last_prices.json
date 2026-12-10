@@ -42,7 +42,7 @@
     }
   },
   "https://www.runnmore.com/patike/69788780-adidas-patike-adizero-adios-pro-4": {
-    "price": 24999.0,
+    "price": 19999.2,
     "currency": "RSD",
     "name": "adidas Patike Adizero Adios Pro 4",
     "in_stock": false
@@ -63,7 +63,7 @@
         "in_stock": false
       },
       "Run'n'more|1013A162-400": {
-        "price": 31999.0,
+        "price": 25599.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69809398-asics-patike-metaspeed-sky-tokyo",
         "in_stock": false
@@ -81,7 +81,7 @@
         "in_stock": false
       },
       "Sportvision|1013A162-400": {
-        "price": 31999.0,
+        "price": 22399.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70088219-asics-metaspeed-sky-tokyo",
         "in_stock": false
@@ -98,19 +98,19 @@
     "name": "ASICS MEGABLAST",
     "offers": {
       "Run'n'more|1013A170-400": {
-        "price": 28999.0,
+        "price": 23199.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69807698-asics-patike-megablast",
         "in_stock": false
       },
       "Sportvision|1013A170-400": {
-        "price": 28999.0,
+        "price": 20299.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70084840-asics-megablast",
         "in_stock": false
       },
       "Run'n'more|1013A170-101": {
-        "price": 28999.0,
+        "price": 23199.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69867804-asics-patike-megablast",
         "in_stock": true
@@ -186,7 +186,7 @@
     "name": "Adidas ADIZERO EVO SL",
     "offers": {
       "Sportvision|KJ2521": {
-        "price": 17599.0,
+        "price": 12319.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70092400-adidas-adizero-evo-sl",
         "in_stock": true
@@ -216,7 +216,7 @@
         "in_stock": true
       },
       "Run'n'more|KJ2521": {
-        "price": 17599.0,
+        "price": 12319.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69813799-adidas-patike-adizero-evo-sl",
         "in_stock": true
@@ -394,13 +394,13 @@
     "name": "Nike VOMERO PLUS",
     "offers": {
       "Run'n'more|HV8150-111": {
-        "price": 23499.0,
+        "price": 18799.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69811291-nike-patike-vomero-plus",
         "in_stock": true
       },
       "Sportvision|HV8150-111": {
-        "price": 23499.0,
+        "price": 16449.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70090525-nike-vomero-plus",
         "in_stock": true
@@ -514,10 +514,22 @@
         "in_stock": true
       },
       "Sportvision|HV8150-300": {
-        "price": 23499.0,
+        "price": 16449.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70059920-nike-vomero-plus",
         "in_stock": false
+      },
+      "Run'n'more|HV8150-200": {
+        "price": 23499.0,
+        "currency": "RSD",
+        "store_url": "https://www.runnmore.com/patike/69873812-nike-patike-nike-vomero-plus",
+        "in_stock": true
+      },
+      "Sportvision|HV8150-200": {
+        "price": 23499.0,
+        "currency": "RSD",
+        "store_url": "https://www.sportvision.rs/patike/70158618-nike-nike-vomero-plus",
+        "in_stock": true
       }
     }
   },
@@ -546,13 +558,13 @@
         "price": 23999.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70097205-nike-air-zoom-alphafly-3",
-        "in_stock": true
+        "in_stock": false
       },
       "Run'n'more|FD8311-402": {
-        "price": 29999.0,
+        "price": 23999.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69817727-nike-patike-air-zoom-alphafly-3",
-        "in_stock": true
+        "in_stock": false
       },
       "Intersport|FD8311-003": {
         "price": 31599.0,
@@ -644,7 +656,7 @@
         "in_stock": true
       },
       "Run'n'more|HF6414-300": {
-        "price": 22999.0,
+        "price": 18399.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69788515-nike-patike-zoomx-vaporfly-next-4",
         "in_stock": true
@@ -668,7 +680,7 @@
         "in_stock": true
       },
       "Run'n'more|HF6414-800": {
-        "price": 23999.0,
+        "price": 19199.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69787996-nike-patike-zoomx-vaporfly-4",
         "in_stock": true
@@ -686,13 +698,13 @@
         "in_stock": false
       },
       "Run'n'more|IQ7313-200": {
-        "price": 24999.0,
+        "price": 19999.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69788710-nike-patike-vaporfly-4-x-renegade",
         "in_stock": true
       },
       "Run'n'more|IM8203-400": {
-        "price": 23999.0,
+        "price": 19199.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69819147-nike-patike-vaporfly-4",
         "in_stock": true
@@ -721,13 +733,13 @@
         "in_stock": true
       },
       "Sportvision|IW2349-001": {
-        "price": 19499.0,
+        "price": 13649.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70098923-nike-air-zoom-pegasus-42",
         "in_stock": true
       },
       "Run'n'more|IW2349-001": {
-        "price": 19499.0,
+        "price": 15599.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69818728-nike-patike-air-zoom-pegasus-42",
         "in_stock": true
@@ -745,7 +757,7 @@
         "in_stock": true
       },
       "Run'n'more|IV6292-451": {
-        "price": 14999.0,
+        "price": 11999.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69812630-nike-patike-air-zoom-pegasus-42",
         "in_stock": true
@@ -757,7 +769,7 @@
         "in_stock": true
       },
       "Run'n'more|IB1873-008": {
-        "price": 17999.0,
+        "price": 14399.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69814205-nike-patike-air-zoom-pegasus-42",
         "in_stock": true
@@ -775,13 +787,13 @@
         "in_stock": true
       },
       "Run'n'more|IB1873-006": {
-        "price": 17999.0,
+        "price": 14399.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69817579-nike-patike-air-zoom-pegasus-42",
         "in_stock": true
       },
       "Sportvision|IB1873-006": {
-        "price": 17999.0,
+        "price": 12599.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70097055-nike-pegasus-42",
         "in_stock": true
@@ -805,7 +817,7 @@
         "in_stock": true
       },
       "Run'n'more|IB1873-702": {
-        "price": 13999.0,
+        "price": 11199.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69788650-nike-patike-air-zoom-pegasus-42",
         "in_stock": true
@@ -864,7 +876,7 @@
         "in_stock": true
       },
       "Sportvision|FN8454-404": {
-        "price": 21999.0,
+        "price": 15399.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70092917-nike-zoom-fly-6",
         "in_stock": true
@@ -882,7 +894,7 @@
         "in_stock": true
       },
       "Sportvision|IU5066-068": {
-        "price": 23499.0,
+        "price": 16449.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70100551-nike-zoom-fly-6",
         "in_stock": false
@@ -906,7 +918,7 @@
         "in_stock": true
       },
       "Run'n'more|IQ0666-500": {
-        "price": 21999.0,
+        "price": 17599.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69867585-nike-patike-zoom-fly-6-rsg",
         "in_stock": true
@@ -976,7 +988,7 @@
         "in_stock": false
       },
       "Sportvision|1162030-BBLC": {
-        "price": 14999.0,
+        "price": 11999.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70069632-hoka-clifton-10",
         "in_stock": false
@@ -1033,13 +1045,13 @@
         "in_stock": false
       },
       "Run'n'more|1168724-NZS": {
-        "price": 18999.0,
+        "price": 15199.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69786892-hoka-patike-rocket-x-3",
         "in_stock": false
       },
       "Sportvision|1168724-BNNN": {
-        "price": 29999.0,
+        "price": 20999.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70149938-hoka-rocket-x-3",
         "in_stock": true
@@ -1086,7 +1098,7 @@
         "in_stock": false
       },
       "Sportvision|1168720-CRYV": {
-        "price": 23999.0,
+        "price": 16799.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70149903-hoka-m-mach-x-3",
         "in_stock": true
@@ -1133,7 +1145,7 @@
         "in_stock": true
       },
       "Run'n'more|1171927-CRBN": {
-        "price": 32999.0,
+        "price": 26399.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69867727-hoka-patike-cielo-x13-0",
         "in_stock": true
@@ -1153,16 +1165,16 @@
     "in_stock": true
   },
   "https://www.amazon.de/dp/B0GD2VF4YN": {
-    "price": 298.04,
+    "price": 301.73,
     "currency": "EUR",
     "name": "PUMA Deviate Nitro 4 Herren-Laufschuhe",
-    "in_stock": false
+    "in_stock": true
   },
   "https://www.amazon.de/dp/B0GD2KPSM6": {
-    "price": 298.04,
+    "price": 301.73,
     "currency": "EUR",
     "name": "PUMA Deviate Nitro 4 Herren-Laufschuhe",
-    "in_stock": false
+    "in_stock": true
   },
   "https://www.amazon.de/dp/B0GJ7MF13F": {
     "price": 370.84,
@@ -1192,25 +1204,25 @@
     "price": 199.95,
     "currency": "EUR",
     "name": "New Balance Herren FuelCell Supercomp Elite V5Laufschuh",
-    "in_stock": false
+    "in_stock": true
   },
   "https://www.amazon.de/dp/B0F4LNT5PY": {
-    "price": 217.45,
+    "price": 199.95,
     "currency": "EUR",
     "name": "New Balance Herren FuelCell Supercomp Elite V5Laufschuh",
-    "in_stock": false
+    "in_stock": true
   },
   "https://www.amazon.de/dp/B0DN3Q5B49": {
     "price": 125.2,
     "currency": "EUR",
     "name": "HOKA Herren Laufschuhe",
-    "in_stock": false
+    "in_stock": true
   },
   "https://www.amazon.de/dp/B0DN3TBCGX": {
     "price": 125.25,
     "currency": "EUR",
     "name": "HOKA Herren Laufschuhe",
-    "in_stock": false
+    "in_stock": true
   },
   "https://www.amazon.de/dp/B0DN59MLGZ": {
     "price": null,
@@ -1228,19 +1240,19 @@
     "price": 217.04,
     "currency": "EUR",
     "name": "Hoka Herren Mach X 3Laufschuh",
-    "in_stock": true
+    "in_stock": false
   },
   "https://www.amazon.de/dp/B0F9QY49NM": {
     "price": 223.7,
     "currency": "EUR",
     "name": "Hoka Herren Mach X 3Laufschuh",
-    "in_stock": true
+    "in_stock": false
   },
   "https://trebapatike.rs/sr/mizuno-wave-horizon-9": {
     "name": "Mizuno WAVE HORIZON 9",
     "offers": {
       "Sportvision|J1GC262651": {
-        "price": 21999.0,
+        "price": 15399.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70144884-mizuno-wave-skyrise-7",
         "in_stock": true
@@ -1269,7 +1281,7 @@
     "price": 179.9,
     "currency": "EUR",
     "name": "Mizuno Herren Laufschuh Wave Horizon 9 - J1GC2626",
-    "in_stock": false
+    "in_stock": true
   },
   "https://www.amazon.com/dp/B0F9Z1DQXH": {
     "price": null,
@@ -1320,25 +1332,25 @@
     "in_stock": false
   },
   "https://www.fashionandfriends.com/rs/wellensteyn-puffer-muska-jakna-wemolm-856-do/": {
-    "price": 35990.0,
+    "price": 28792.0,
     "currency": "RSD",
     "name": "Wellensteyn - Puffer muška jakna",
     "in_stock": true
   },
   "https://www.fashionandfriends.com/rs/wellensteyn-crna-muska-jakna-webbms-870-sw/": {
-    "price": 35990.0,
+    "price": 28792.0,
     "currency": "RSD",
     "name": "Wellensteyn - Crna muška jakna",
     "in_stock": true
   },
   "https://www.fashionandfriends.com/rs/wellensteyn-crna-muska-jakna-wemolm-719-sw/": {
-    "price": 35990.0,
+    "price": 28792.0,
     "currency": "RSD",
     "name": "Wellensteyn - Crna muška jakna",
     "in_stock": true
   },
   "https://www.fashionandfriends.com/rs/wellensteyn-prosivena-muska-jakna-wemolm-462-sw/": {
-    "price": 35990.0,
+    "price": 28792.0,
     "currency": "RSD",
     "name": "Wellensteyn - Prošivena muška jakna",
     "in_stock": true
@@ -1350,19 +1362,19 @@
     "in_stock": true
   },
   "https://www.fashionandfriends.com/rs/levis-512-slim-taper-muske-farmerke-lv28833-1561/": {
-    "price": 14490.0,
+    "price": 11592.0,
     "currency": "RSD",
     "name": "Levis - 512 slim taper muške farmerke",
     "in_stock": true
   },
   "https://www.fashionandfriends.com/rs/levis-512-muske-farmerke-lv28833-1262/": {
-    "price": 12990.0,
+    "price": 9093.0,
     "currency": "RSD",
     "name": "Levis - 512 muške farmerke",
     "in_stock": true
   },
   "https://www.fashionandfriends.com/rs/levis-512-muske-farmerke-lv28833-1573/": {
-    "price": 15490.0,
+    "price": 9294.0,
     "currency": "RSD",
     "name": "Levis - 512 slim taper fit muške farmerke",
     "in_stock": true
@@ -1404,49 +1416,49 @@
     "in_stock": false
   },
   "https://www.fashionandfriends.com/rs/levis-502-muske-farmerke-lv29507-1417/": {
-    "price": 12990.0,
+    "price": 10392.0,
     "currency": "RSD",
     "name": "Levis - 502 muške farmerke",
     "in_stock": true
   },
   "https://www.fashionandfriends.com/rs/levis-502-muske-farmerke-lv29507-1880/": {
-    "price": 12990.0,
+    "price": 9093.0,
     "currency": "RSD",
     "name": "Levis - 502 muške farmerke",
     "in_stock": true
   },
   "https://www.fashionandfriends.com/rs/levis-502-muske-farmerke-lv29507-1420/": {
-    "price": 12990.0,
+    "price": 9093.0,
     "currency": "RSD",
     "name": "Levis - 502 muške farmerke",
     "in_stock": true
   },
   "https://www.fashionandfriends.com/rs/levis-502-muske-farmerke-lv29507-0280/": {
-    "price": 12990.0,
+    "price": 10392.0,
     "currency": "RSD",
     "name": "Levis - 502 muške farmerke",
     "in_stock": true
   },
   "https://www.fashionandfriends.com/rs/levis-502-taper-muske-farmerke-lv29507-1878/": {
-    "price": 14490.0,
+    "price": 10143.0,
     "currency": "RSD",
     "name": "Levis - 502 Taper muške farmerke",
     "in_stock": true
   },
   "https://www.fashionandfriends.com/rs/levis-502-muske-farmerke-lv29507-1884/": {
-    "price": 15490.0,
+    "price": 9294.0,
     "currency": "RSD",
     "name": "Levis - 502 taper muške farmerke",
     "in_stock": true
   },
   "https://www.fashionandfriends.com/rs/levis-502-muske-farmerke-lv29507-1926/": {
-    "price": 15490.0,
+    "price": 12392.0,
     "currency": "RSD",
     "name": "Levis - 502 taper muške farmerke",
     "in_stock": true
   },
   "https://www.fashionandfriends.com/rs/levis-502-taper-muske-farmerke-lv29507-1888/": {
-    "price": 18990.0,
+    "price": 15192.0,
     "currency": "RSD",
     "name": "Levis - 502 Taper muške farmerke",
     "in_stock": true
