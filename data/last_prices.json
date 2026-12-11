@@ -116,7 +116,7 @@
         "in_stock": true
       },
       "Sportvision|1013A170-101": {
-        "price": 28999.0,
+        "price": 20299.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70149994-asics-megablast",
         "in_stock": true
@@ -189,7 +189,7 @@
         "price": 12319.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70092400-adidas-adizero-evo-sl",
-        "in_stock": true
+        "in_stock": false
       },
       "Intersport|JH6206": {
         "price": 14079.0,
@@ -219,7 +219,7 @@
         "price": 12319.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69813799-adidas-patike-adizero-evo-sl",
-        "in_stock": true
+        "in_stock": false
       },
       "Sportvision|KI4542": {
         "price": 12319.0,
@@ -240,13 +240,13 @@
         "in_stock": true
       },
       "ET Sport|KI6901": {
-        "price": 12736.0,
+        "price": 11321.0,
         "currency": "RSD",
         "store_url": "https://www.etsport.rs/patike-za-trcanje/33985-patike-adidas-adizero-evo-sl-woven-m",
         "in_stock": true
       },
       "ET Sport|KI6927": {
-        "price": 11940.0,
+        "price": 10614.0,
         "currency": "RSD",
         "store_url": "https://www.etsport.rs/patike-za-trcanje/33630-patike-adidas-adizero-evo-sl-woven-m",
         "in_stock": true
@@ -472,7 +472,7 @@
         "in_stock": false
       },
       "Run'n'more|HV8150-003": {
-        "price": 23499.0,
+        "price": 18799.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69772326-nike-patike-vomero-plus",
         "in_stock": false
@@ -520,13 +520,13 @@
         "in_stock": false
       },
       "Run'n'more|HV8150-200": {
-        "price": 23499.0,
+        "price": 18799.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69873812-nike-patike-nike-vomero-plus",
         "in_stock": true
       },
       "Sportvision|HV8150-200": {
-        "price": 23499.0,
+        "price": 16449.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70158618-nike-nike-vomero-plus",
         "in_stock": true
@@ -644,7 +644,7 @@
     "name": "Nike VAPORFLY 4",
     "offers": {
       "Run'n'more|IM8068-999": {
-        "price": 23999.0,
+        "price": 19199.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69786021-nike-patike-vaporfly-4",
         "in_stock": true
@@ -775,7 +775,7 @@
         "in_stock": true
       },
       "Sportvision|IB1873-008": {
-        "price": 17999.0,
+        "price": 12599.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70094405-nike-pegasus-42",
         "in_stock": true
@@ -870,7 +870,7 @@
         "in_stock": true
       },
       "Run'n'more|IW1246-099": {
-        "price": 17999.0,
+        "price": 14399.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69808723-nike-patike-zoom-fly-6",
         "in_stock": true
@@ -906,7 +906,7 @@
         "in_stock": false
       },
       "Run'n'more|IU5066-068": {
-        "price": 23499.0,
+        "price": 18799.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69819262-nike-patike-zoom-fly-6",
         "in_stock": false
@@ -924,13 +924,13 @@
         "in_stock": true
       },
       "Sportvision|IQ0666-500": {
-        "price": 21999.0,
+        "price": 15399.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70149590-nike-zoom-fly-6-rsg",
         "in_stock": true
       },
       "Run'n'more|FN8454-404": {
-        "price": 21999.0,
+        "price": 17599.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69813452-nike-patike-zoom-fly-6",
         "in_stock": true
@@ -965,7 +965,7 @@
         "in_stock": false
       },
       "Sportvision|MRCELLR5": {
-        "price": 17999.0,
+        "price": 19999.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70057968-new-balance-fuelcell",
         "in_stock": false
@@ -1000,7 +1000,7 @@
         "in_stock": false
       },
       "Run'n'more|1162030-BBLC": {
-        "price": 14999.0,
+        "price": 11999.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69784557-hoka-patike-clifton-10",
         "in_stock": false
@@ -1057,7 +1057,7 @@
         "in_stock": true
       },
       "Run'n'more|1168724-BNNN": {
-        "price": 29999.0,
+        "price": 23999.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69867742-hoka-patike-rocket-x-3",
         "in_stock": true
@@ -1104,7 +1104,7 @@
         "in_stock": true
       },
       "Run'n'more|1168720-CRYV": {
-        "price": 23999.0,
+        "price": 19199.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69867717-hoka-patike-mach-x-3",
         "in_stock": true
@@ -1139,7 +1139,7 @@
         "in_stock": false
       },
       "Sportvision|1171927-CRBN": {
-        "price": 32999.0,
+        "price": 23099.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70149917-hoka-cielo-x13-0",
         "in_stock": true
@@ -1210,16 +1210,16 @@
     "price": 199.95,
     "currency": "EUR",
     "name": "New Balance Herren FuelCell Supercomp Elite V5Laufschuh",
-    "in_stock": true
+    "in_stock": false
   },
   "https://www.amazon.de/dp/B0DN3Q5B49": {
-    "price": 125.2,
+    "price": 133.97,
     "currency": "EUR",
     "name": "HOKA Herren Laufschuhe",
     "in_stock": true
   },
   "https://www.amazon.de/dp/B0DN3TBCGX": {
-    "price": 125.25,
+    "price": 133.97,
     "currency": "EUR",
     "name": "HOKA Herren Laufschuhe",
     "in_stock": true
@@ -1258,7 +1258,7 @@
         "in_stock": true
       },
       "Run'n'more|J1GC262651": {
-        "price": 21999.0,
+        "price": 15399.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69865045-mizuno-patike-wave-skyrise-7",
         "in_stock": true
