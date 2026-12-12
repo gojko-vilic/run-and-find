@@ -991,10 +991,10 @@
         "price": 11999.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70069632-hoka-clifton-10",
-        "in_stock": false
+        "in_stock": true
       },
       "Sportvision|1162030-PTYG": {
-        "price": 13499.0,
+        "price": 14999.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70069667-hoka-clifton-10",
         "in_stock": false
@@ -1159,7 +1159,7 @@
     }
   },
   "https://www.amazon.de/dp/B0F82S1DNL": {
-    "price": 135.0,
+    "price": 139.5,
     "currency": "EUR",
     "name": "adidas Performance Adizero EVO SL Lightstrikepro Laufschuh Herren",
     "in_stock": true
@@ -1189,10 +1189,10 @@
     "in_stock": false
   },
   "https://www.amazon.de/dp/B0FRNJL1K5": {
-    "price": 134.98,
+    "price": 162.2,
     "currency": "EUR",
     "name": "Nike Herren Air Zoom Pegasus 42Straßen-Laufschuh",
-    "in_stock": false
+    "in_stock": true
   },
   "https://www.amazon.de/dp/B0FRNCC9TK": {
     "price": 134.98,
@@ -1243,10 +1243,10 @@
     "in_stock": false
   },
   "https://www.amazon.de/dp/B0F9QY49NM": {
-    "price": 223.7,
+    "price": 223.16,
     "currency": "EUR",
     "name": "Hoka Herren Mach X 3Laufschuh",
-    "in_stock": false
+    "in_stock": true
   },
   "https://trebapatike.rs/sr/mizuno-wave-horizon-9": {
     "name": "Mizuno WAVE HORIZON 9",
@@ -1341,7 +1341,7 @@
     "price": 28792.0,
     "currency": "RSD",
     "name": "Wellensteyn - Crna muška jakna",
-    "in_stock": true
+    "in_stock": false
   },
   "https://www.fashionandfriends.com/rs/wellensteyn-crna-muska-jakna-wemolm-719-sw/": {
     "price": 28792.0,
