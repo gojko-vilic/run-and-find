@@ -222,7 +222,7 @@
         "in_stock": false
       },
       "Sportvision|KI4542": {
-        "price": 12319.0,
+        "price": 17599.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70096872-adidas-adizero-evo-sl",
         "in_stock": true
@@ -659,13 +659,13 @@
         "price": 18399.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69788515-nike-patike-zoomx-vaporfly-next-4",
-        "in_stock": true
+        "in_stock": false
       },
       "Sportvision|HF6414-300": {
         "price": 18399.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70083330-nike-zoomx-vaporfly-next-4",
-        "in_stock": true
+        "in_stock": false
       },
       "Sportvision|IM8203-400": {
         "price": 19199.0,
@@ -1100,7 +1100,7 @@
       "Sportvision|1168720-CRYV": {
         "price": 16799.0,
         "currency": "RSD",
-        "store_url": "https://www.sportvision.rs/patike/70149903-hoka-m-mach-x-3",
+        "store_url": "https://www.sportvision.rs/patike/70149903-hoka-mach-x-3",
         "in_stock": true
       },
       "Run'n'more|1168720-CRYV": {
@@ -1159,7 +1159,7 @@
     }
   },
   "https://www.amazon.de/dp/B0F82S1DNL": {
-    "price": 139.5,
+    "price": 153.11,
     "currency": "EUR",
     "name": "adidas Performance Adizero EVO SL Lightstrikepro Laufschuh Herren",
     "in_stock": true
