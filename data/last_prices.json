@@ -397,13 +397,13 @@
         "price": 18799.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69811291-nike-patike-vomero-plus",
-        "in_stock": true
+        "in_stock": false
       },
       "Sportvision|HV8150-111": {
         "price": 16449.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70090525-nike-vomero-plus",
-        "in_stock": true
+        "in_stock": false
       },
       "Extra Sports|HV8150-801": {
         "price": 13999.0,
@@ -867,13 +867,13 @@
         "price": 14399.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70087102-nike-zoom-fly-6",
-        "in_stock": true
+        "in_stock": false
       },
       "Run'n'more|IW1246-099": {
         "price": 14399.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69808723-nike-patike-zoom-fly-6",
-        "in_stock": true
+        "in_stock": false
       },
       "Sportvision|FN8454-404": {
         "price": 15399.0,
