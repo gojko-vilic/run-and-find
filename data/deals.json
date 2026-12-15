@@ -1,6 +1,6 @@
 {
   "camper 36411-037 herren stiefel": {
-    "high": 100.52,
+    "high": 106.78,
     "name": "Camper 36411-037 Herren Stiefel"
   },
   "camper asia canton 18316, herren sneaker": {
@@ -17,6 +17,11 @@
     "name": "Camper Baby - Mädchen Peu Cami K900348Chelsea Boot",
     "notified": 33.98
   },
+  "camper beetle 36530, herren stiefel": {
+    "high": 200.68,
+    "name": "Camper Beetle 36530, Herren Stiefel",
+    "notified": 104.62
+  },
   "camper beetle damen kurzschaft stiefel": {
     "high": 99.0,
     "name": "Camper Beetle Damen Kurzschaft Stiefel"
@@ -29,14 +34,28 @@
     "high": 84.65,
     "name": "Camper Bianca 20910, Damen Pumps"
   },
+  "camper brutus": {
+    "high": 200.68,
+    "name": "Camper Brutus",
+    "notified": 95.15
+  },
   "camper brutus kids": {
     "high": 99.83,
     "name": "Camper Brutus Kids",
     "notified": 49.1
   },
   "camper camaleon 1975, women sneaker bootie": {
-    "high": 79.81,
+    "high": 84.36,
     "name": "Camper Camaleon 1975, Women Sneaker Bootie"
+  },
+  "camper chasis sport herren klassische stiefel": {
+    "high": 82.26,
+    "name": "Camper Chasis Sport Herren Klassische Stiefel"
+  },
+  "camper damen 1913 k400451ankle boot": {
+    "high": 211.76,
+    "name": "Camper Damen 1913 K400451Ankle Boot",
+    "notified": 103.46
   },
   "camper damen balloon sandalen": {
     "high": 141.18,
@@ -44,8 +63,9 @@
     "notified": 71.59
   },
   "camper damen brutus k400325medium lace boot": {
-    "high": 89.84,
-    "name": "Camper Damen Brutus K400325Medium Lace Boot"
+    "high": 181.51,
+    "name": "Camper Damen Brutus K400325Medium Lace Boot",
+    "notified": 90.38
   },
   "camper damen brutus k400698chelsea boot": {
     "high": 181.51,
@@ -65,18 +85,38 @@
     "high": 116.38,
     "name": "Camper Damen Brutus Trek K400719Medium Boot"
   },
+  "camper damen brutus+ k201839basket": {
+    "high": 169.42,
+    "name": "Camper Damen Brutus+ K201839Basket",
+    "notified": 91.87
+  },
+  "camper damen casi myra k201083ballet flat": {
+    "high": 151.26,
+    "name": "Camper Damen Casi Myra K201083Ballet Flat",
+    "notified": 67.97
+  },
   "camper damen casi myra k201629mary jane": {
     "high": 73.98,
     "name": "Camper Damen Casi Myra K201629Mary Jane"
   },
   "camper damen dana k201489fisherman": {
-    "high": 69.56,
-    "name": "Camper Damen Dana K201489Fisherman"
+    "high": 161.34,
+    "name": "Camper Damen Dana K201489Fisherman",
+    "notified": 79.42
   },
   "camper damen drift k201161 sneaker": {
     "high": 136.14,
     "name": "Camper Damen Drift K201161 Sneaker",
     "notified": 67.06
+  },
+  "camper damen formiga k400391 ankle boot": {
+    "high": 200.68,
+    "name": "Camper Damen Formiga K400391 Ankle Boot",
+    "notified": 91.82
+  },
+  "camper damen formiga k400391ankle boot": {
+    "high": 93.76,
+    "name": "Camper Damen Formiga K400391Ankle Boot"
   },
   "camper damen ground k400654chelsea boot": {
     "high": 231.94,
@@ -87,10 +127,19 @@
     "high": 109.75,
     "name": "Camper Damen Iman K200685 Sneaker"
   },
+  "camper damen iman k400300ankle boot": {
+    "high": 181.51,
+    "name": "Camper Damen Iman K400300Ankle Boot",
+    "notified": 84.48
+  },
   "camper damen k201392 pelotas xlf sneaker": {
     "high": 126.05,
     "name": "Camper Damen K201392 Pelotas XLF Sneaker",
     "notified": 61.72
+  },
+  "camper damen katie chelsea boots stiefel": {
+    "high": 120.0,
+    "name": "Camper Damen Katie Chelsea Boots Stiefel"
   },
   "camper damen katiemary jane halbschuhe": {
     "high": 89.46,
@@ -100,27 +149,78 @@
     "high": 126.05,
     "name": "Camper Damen Kora K201739 2-Strap Sandal"
   },
+  "camper damen kora k400798zip bootie": {
+    "high": 166.39,
+    "name": "Camper Damen Kora K400798Zip Bootie",
+    "notified": 79.56
+  },
+  "camper damen kora k400800 medium boot": {
+    "high": 140.86,
+    "name": "Camper Damen Kora K400800 Medium Boot"
+  },
+  "camper damen milah ankle boot": {
+    "high": 196.64,
+    "name": "Camper Damen Milah Ankle Boot",
+    "notified": 92.5
+  },
+  "camper damen milah k201930 monk-strap": {
+    "high": 186.55,
+    "name": "Camper Damen Milah K201930 Monk-Strap",
+    "notified": 91.39
+  },
   "camper damen milah k400575chelsea bootie": {
     "high": 211.76,
     "name": "Camper Damen Milah K400575Chelsea Bootie",
     "notified": 100.13
+  },
+  "camper damen milah k400704chelsea boot": {
+    "high": 211.76,
+    "name": "Camper Damen Milah K400704Chelsea Boot",
+    "notified": 98.22
+  },
+  "camper damen milah k400776zip bootie": {
+    "high": 200.68,
+    "name": "Camper Damen Milah K400776Zip Bootie",
+    "notified": 95.15
+  },
+  "camper damen milahshoes": {
+    "high": 86.52,
+    "name": "Camper Damen Milahshoes"
   },
   "camper damen miloxford": {
     "high": 146.22,
     "name": "Camper Damen MilOxford",
     "notified": 72.3
   },
+  "camper damen niki k400712ankle boot": {
+    "high": 221.84,
+    "name": "Camper Damen Niki K400712Ankle Boot",
+    "notified": 102.55
+  },
+  "camper damen niki k400713ankle boot": {
+    "high": 200.68,
+    "name": "Camper Damen Niki K400713Ankle Boot",
+    "notified": 100.99
+  },
   "camper damen oruga tws twins-k200157 flat sandal": {
-    "high": 62.33,
+    "high": 63.38,
     "name": "Camper Damen Oruga TWS Twins-k200157 Flat Sandal"
   },
   "camper damen oruga up k200848sandal": {
     "high": 84.28,
     "name": "Camper Damen Oruga Up K200848Sandal"
   },
+  "camper damen path k201542sneaker": {
+    "high": 72.55,
+    "name": "Camper Damen Path K201542Sneaker"
+  },
   "camper damen pelotas athens k201826sneaker": {
     "high": 64.76,
     "name": "Camper Damen Pelotas Athens K201826Sneaker"
+  },
+  "camper damen pelotas flota up k201726sandal": {
+    "high": 71.16,
+    "name": "Camper Damen Pelotas Flota Up K201726Sandal"
   },
   "camper damen pelotas flota up k201727x-strap sandal": {
     "high": 136.14,
@@ -138,14 +238,24 @@
     "high": 77.53,
     "name": "Camper Damen Peu Cami K201667 Basket"
   },
+  "camper damen peu cami k400505ankle boot": {
+    "high": 221.84,
+    "name": "Camper Damen Peu Cami K400505Ankle Boot",
+    "notified": 105.56
+  },
   "camper damen peu cami k400506ankle boot": {
-    "high": 85.31,
+    "high": 85.97,
     "name": "Camper Damen Peu Cami K400506Ankle Boot"
   },
   "camper damen peu cami k400509ankle boot": {
     "high": 200.68,
     "name": "Camper Damen Peu Cami K400509Ankle Boot",
     "notified": 96.68
+  },
+  "camper damen peu cami k400598mid calf boot": {
+    "high": 226.9,
+    "name": "Camper Damen Peu Cami K400598Mid Calf Boot",
+    "notified": 104.72
   },
   "camper damen peu cami k400676ankle boot": {
     "high": 104.87,
@@ -156,10 +266,24 @@
     "name": "Camper Damen Peu Cami-k201477 Sneaker",
     "notified": 87.48
   },
+  "camper damen peu knöchelstiefel": {
+    "high": 126.05,
+    "name": "Camper Damen Peu Knöchelstiefel",
+    "notified": 60.3
+  },
+  "camper damen peu path+ k400862high boot": {
+    "high": 85.16,
+    "name": "Camper Damen Peu Path+ K400862High Boot"
+  },
   "camper damen peu pista gm k400481lace up bootie": {
     "high": 231.94,
     "name": "Camper Damen Peu Pista Gm K400481Lace Up Bootie",
     "notified": 109.78
+  },
+  "camper damen peu pista gm k400649mid calf boot": {
+    "high": 252.1,
+    "name": "Camper Damen Peu Pista Gm K400649Mid Calf Boot",
+    "notified": 115.56
   },
   "camper damen peu pista gm k400739 ankle boot": {
     "high": 181.51,
@@ -174,6 +298,11 @@
     "high": 74.08,
     "name": "Camper Damen Peu Roda K400742Sneaker Bootie"
   },
+  "camper damen peu touring k201838mary jane": {
+    "high": 115.97,
+    "name": "Camper Damen Peu Touring K201838Mary Jane",
+    "notified": 67.0
+  },
   "camper damen right nina 21735 strap": {
     "high": 121.01,
     "name": "Camper Damen Right Nina 21735 Strap",
@@ -184,17 +313,29 @@
     "name": "Camper Damen Right Nina Ballerinas"
   },
   "camper damen right nina k201364ballet flat": {
-    "high": 78.66,
-    "name": "Camper Damen Right Nina K201364Ballet Flat"
+    "high": 131.09,
+    "name": "Camper Damen Right Nina K201364Ballet Flat",
+    "notified": 74.84
+  },
+  "camper damen right nina k201421 moccasin": {
+    "high": 146.22,
+    "name": "Camper Damen Right Nina K201421 Moccasin",
+    "notified": 73.09
   },
   "camper damen right nina k400313chelsea boot": {
     "high": 156.3,
     "name": "Camper Damen Right Nina K400313Chelsea Boot",
     "notified": 93.78
   },
+  "camper damen right nina k400805bootie": {
+    "high": 166.39,
+    "name": "Camper Damen Right Nina K400805Bootie",
+    "notified": 88.6
+  },
   "camper damen right nina-k201365mary jane schuh": {
-    "high": 129.32,
-    "name": "Camper Damen Right Nina-k201365Mary Jane Schuh"
+    "high": 131.09,
+    "name": "Camper Damen Right Nina-k201365Mary Jane Schuh",
+    "notified": 76.94
   },
   "camper damen rolling k400410ankle boot": {
     "high": 211.76,
@@ -204,6 +345,14 @@
   "camper damen runner four k201855sneaker": {
     "high": 120.0,
     "name": "Camper Damen Runner Four K201855Sneaker"
+  },
+  "camper damen runner k21 k400648 sneaker bootie": {
+    "high": 87.29,
+    "name": "Camper Damen Runner K21 K400648 Sneaker bootie"
+  },
+  "camper damen runner up k201457sneaker": {
+    "high": 67.55,
+    "name": "Camper Damen Runner Up K201457Sneaker"
   },
   "camper damen runner up k201516sneaker": {
     "high": 136.14,
@@ -221,16 +370,22 @@
     "notified": 64.74
   },
   "camper damen runner up-k200645 sneaker": {
-    "high": 81.68,
-    "name": "Camper Damen Runner Up-k200645 Sneaker"
+    "high": 141.18,
+    "name": "Camper Damen Runner Up-k200645 Sneaker",
+    "notified": 62.02
   },
   "camper damen stiefel & stiefeletten": {
     "high": 109.0,
     "name": "Camper Damen Stiefel & Stiefeletten"
   },
   "camper damen uno-21815 sneaker": {
-    "high": 107.46,
+    "high": 114.96,
     "name": "Camper Damen Uno-21815 Sneaker"
+  },
+  "camper damen wanda-k400228ankle boot": {
+    "high": 161.34,
+    "name": "Camper Damen Wanda-k400228Ankle Boot",
+    "notified": 85.52
   },
   "camper damen wonder-k400319 chelsea boot": {
     "high": 125.15,
@@ -240,6 +395,10 @@
     "high": 131.09,
     "name": "Camper GOBI ISLA",
     "notified": 65.5
+  },
+  "camper ground herren ankle boot": {
+    "high": 103.02,
+    "name": "Camper Ground Herren Ankle Boot"
   },
   "camper herren 1913 18552derbys": {
     "high": 87.73,
@@ -282,16 +441,24 @@
     "name": "Camper Herren Beetle K300453Ankle Boot"
   },
   "camper herren beetle-k300327sneaker": {
-    "high": 277.93,
+    "high": 281.36,
     "name": "Camper Herren Beetle-k300327Sneaker"
   },
   "camper herren beetlesneaker": {
     "high": 93.83,
     "name": "Camper Herren BeetleSneaker"
   },
+  "camper herren bill k300235ankle boot": {
+    "high": 92.96,
+    "name": "Camper Herren Bill K300235Ankle Boot"
+  },
   "camper herren brutus k300245medium lace boot": {
     "high": 101.6,
     "name": "Camper Herren Brutus K300245Medium Lace Boot"
+  },
+  "camper herren brutus k300444ankle boot": {
+    "high": 107.72,
+    "name": "Camper Herren Brutus K300444Ankle Boot"
   },
   "camper herren brutus sandal k100775x-strap sandal": {
     "high": 75.66,
@@ -322,7 +489,7 @@
     "name": "Camper Herren Chasis Sneaker"
   },
   "camper herren chasis sport k300236basket bootie": {
-    "high": 116.0,
+    "high": 118.93,
     "name": "Camper Herren Chasis Sport K300236Basket bootie"
   },
   "camper herren chasis-k100836 sneaker": {
@@ -338,20 +505,32 @@
     "name": "Camper Herren Drift K100876 Sneaker"
   },
   "camper herren drift k100876sneaker": {
-    "high": 69.0,
+    "high": 75.78,
     "name": "Camper Herren Drift K100876Sneaker"
+  },
+  "camper herren ground k300405 basket bootie": {
+    "high": 103.54,
+    "name": "Camper Herren Ground K300405 Basket bootie"
   },
   "camper herren karst k101048 sandal": {
     "high": 54.18,
     "name": "Camper Herren Karst K101048 Sandal"
+  },
+  "camper herren match-k100539t-strap sandal": {
+    "high": 58.64,
+    "name": "Camper Herren Match-k100539T-Strap Sandal"
   },
   "camper herren match-k100781 sandal": {
     "high": 95.8,
     "name": "Camper Herren Match-k100781 Sandal",
     "notified": 54.46
   },
+  "camper herren neuman oxford schnürhalbschuhe": {
+    "high": 85.42,
+    "name": "Camper Herren Neuman Oxford Schnürhalbschuhe"
+  },
   "camper herren norman k100998blucher": {
-    "high": 92.77,
+    "high": 124.03,
     "name": "Camper Herren Norman K100998Blucher"
   },
   "camper herren norman k100999wallabee": {
@@ -371,8 +550,12 @@
     "high": 70.07,
     "name": "Camper Herren Oruga K100287 Sandal"
   },
+  "camper herren oruga sandal k100285flat sandal": {
+    "high": 136.14,
+    "name": "Camper Herren Oruga Sandal K100285Flat Sandal"
+  },
   "camper herren oruga sandal k100286flat sandal": {
-    "high": 68.87,
+    "high": 69.55,
     "name": "Camper Herren Oruga Sandal K100286Flat Sandal"
   },
   "camper herren oruga sandal k100416strap": {
@@ -390,6 +573,10 @@
   "camper herren path k100886sneaker": {
     "high": 78.17,
     "name": "Camper Herren Path K100886Sneaker"
+  },
+  "camper herren pelotas athens k100944sneaker": {
+    "high": 78.66,
+    "name": "Camper Herren Pelotas Athens K100944Sneaker"
   },
   "camper herren pelotas athens k101060sneaker": {
     "high": 71.5,
@@ -412,11 +599,11 @@
     "name": "Camper Herren Pelotas Xlf K100545 Sneaker"
   },
   "camper herren pelotas xlf k100752sneaker": {
-    "high": 75.1,
+    "high": 84.91,
     "name": "Camper Herren Pelotas Xlf K100752Sneaker"
   },
   "camper herren pelotas xlf k101019sneaker": {
-    "high": 63.48,
+    "high": 81.68,
     "name": "Camper Herren Pelotas Xlf K101019Sneaker"
   },
   "camper herren pelotas xlf-k100751 sneaker": {
@@ -427,17 +614,29 @@
     "high": 87.22,
     "name": "Camper Herren Pelotas Xlf-k100899 Sneaker"
   },
+  "camper herren peu cami k100987sneaker": {
+    "high": 80.14,
+    "name": "Camper Herren Peu Cami K100987Sneaker"
+  },
+  "camper herren peu cami k300192 ankle boot": {
+    "high": 89.92,
+    "name": "Camper Herren Peu Cami K300192 Ankle Boot"
+  },
   "camper herren peu path+ k101114basket": {
-    "high": 68.5,
+    "high": 74.51,
     "name": "Camper Herren Peu Path+ K101114Basket"
   },
   "camper herren peu pista gm k300417ankle boot": {
-    "high": 107.34,
+    "high": 122.84,
     "name": "Camper Herren Peu Pista Gm K300417Ankle Boot"
   },
   "camper herren peu pista gm k300472 ankle boot": {
     "high": 119.3,
     "name": "Camper Herren Peu Pista Gm K300472 Ankle Boot"
+  },
+  "camper herren peu pista gm k300472basket bootie": {
+    "high": 113.63,
+    "name": "Camper Herren Peu Pista Gm K300472Basket bootie"
   },
   "camper herren peu rambla vulcanizado sneakers": {
     "high": 59.34,
@@ -469,8 +668,16 @@
     "notified": 52.14
   },
   "camper herren runner four k100893sneaker": {
-    "high": 75.43,
+    "high": 76.46,
     "name": "Camper Herren Runner Four K100893Sneaker"
+  },
+  "camper herren runner four k100908boat shoe": {
+    "high": 85.6,
+    "name": "Camper Herren Runner Four K100908Boat Shoe"
+  },
+  "camper herren runner four k100922 sneaker": {
+    "high": 72.82,
+    "name": "Camper Herren Runner Four K100922 Sneaker"
   },
   "camper herren runner four k101052sneaker": {
     "high": 74.62,
@@ -480,9 +687,17 @@
     "high": 112.69,
     "name": "Camper Herren Runner Four K101073Boat Shoe"
   },
+  "camper herren runner four-k300347 ankle boot": {
+    "high": 90.23,
+    "name": "Camper Herren Runner Four-k300347 Ankle Boot"
+  },
   "camper herren runner k21 k100841sneaker": {
     "high": 83.72,
     "name": "Camper Herren Runner K21 K100841Sneaker"
+  },
+  "camper herren runner k21 k300438sneaker bootie": {
+    "high": 112.94,
+    "name": "Camper Herren Runner K21 K300438Sneaker bootie"
   },
   "camper herren runner k21-k100743 sneaker": {
     "high": 87.73,
@@ -491,6 +706,10 @@
   "camper herren runner k21-k100806 sneaker, größe 39": {
     "high": 66.08,
     "name": "Camper Herren Runner K21-k100806 Sneaker, Größe 39"
+  },
+  "camper herren runner k21-k100841 sneaker": {
+    "high": 83.16,
+    "name": "Camper Herren Runner K21-k100841 Sneaker"
   },
   "camper herren smith-k100478 oxford": {
     "high": 90.76,
@@ -504,13 +723,18 @@
     "high": 91.88,
     "name": "Camper Herren Wagon K101101Basket"
   },
+  "camper herren, casual sneaker": {
+    "high": 108.91,
+    "name": "Camper Herren, Casual Sneaker"
+  },
   "camper herren-bootie-stiefelette": {
-    "high": 71.62,
+    "high": 79.24,
     "name": "Camper Herren-Bootie-Stiefelette"
   },
   "camper iman k400299 damen chelsea boot": {
-    "high": 87.59,
-    "name": "Camper Iman K400299 Damen Chelsea Boot"
+    "high": 186.55,
+    "name": "Camper Iman K400299 Damen Chelsea Boot",
+    "notified": 91.46
   },
   "camper imar 18008-058, herren sneaker": {
     "high": 96.8,
@@ -524,9 +748,31 @@
     "high": 50.63,
     "name": "Camper Jungen Drift Trail K800548Sneaker"
   },
+  "camper jungen norte k900149chelsea bootie": {
+    "high": 60.41,
+    "name": "Camper Jungen Norte K900149Chelsea Bootie"
+  },
+  "camper jungen peu cami k800714basket": {
+    "high": 75.64,
+    "name": "Camper Jungen Peu Cami K800714Basket",
+    "notified": 42.98
+  },
+  "camper jungen peu cami k900386 basket bootie": {
+    "high": 38.6,
+    "name": "Camper Jungen Peu Cami K900386 Basket Bootie"
+  },
   "camper jungen peu cami kids sneaker": {
     "high": 79.67,
     "name": "Camper Jungen Peu Cami Kids Sneaker"
+  },
+  "camper jungen pursuit k900197camper boys pursuit kids stiefelette, navy, 31 eu": {
+    "high": 50.89,
+    "name": "Camper Jungen Pursuit K900197Camper Boys Pursuit Kids Stiefelette, Navy, 31 EU"
+  },
+  "camper jungen runner four k800319 sneaker": {
+    "high": 85.72,
+    "name": "Camper Jungen Runner Four K800319 Sneaker",
+    "notified": 44.04
   },
   "camper jungen runner four kids sneaker, navy, 25 eu": {
     "high": 75.34,
@@ -536,10 +782,18 @@
     "high": 142.92,
     "name": "Camper K300287 Peu Pista GM, Stiefeletten Herren"
   },
+  "camper k300346 runner herren-sportschuhe": {
+    "high": 98.5,
+    "name": "Camper K300346 Runner Herren-Sportschuhe"
+  },
   "camper k800532 oruga, sandalen kinder": {
     "high": 69.58,
     "name": "Camper K800532 Oruga, Sandalen Kinder",
     "notified": 34.49
+  },
+  "camper kudo houston": {
+    "high": 62.89,
+    "name": "Camper KUDO Houston"
   },
   "camper kudo meteor": {
     "high": 71.34,
@@ -548,7 +802,11 @@
   "camper milah stiefeletten bordeaux 002 eu": {
     "high": 200.68,
     "name": "Camper Milah Stiefeletten Bordeaux 002 EU",
-    "notified": 105.06
+    "notified": 88.25
+  },
+  "camper mädchen drift trail k800548 sneaker": {
+    "high": 50.04,
+    "name": "Camper Mädchen Drift Trail K800548 Sneaker"
   },
   "camper mädchen kiddo k900332medium zip/medium elastic": {
     "high": 99.83,
@@ -560,6 +818,21 @@
     "name": "Camper Mädchen Pelotas Flota Sandal K800579Sandal",
     "notified": 47.59
   },
+  "camper mädchen peu cami k800679semi-open shoe": {
+    "high": 69.58,
+    "name": "Camper Mädchen Peu Cami K800679Semi-open Shoe",
+    "notified": 38.81
+  },
+  "camper mädchen peu cami k900305mid calf boot": {
+    "high": 99.83,
+    "name": "Camper Mädchen Peu Cami K900305Mid Calf Boot",
+    "notified": 56.28
+  },
+  "camper mädchen peu cami k900365bootie": {
+    "high": 90.76,
+    "name": "Camper Mädchen Peu Cami K900365Bootie",
+    "notified": 47.4
+  },
   "camper mädchen right 80025 ballerina": {
     "high": 75.64,
     "name": "Camper Mädchen Right 80025 Ballerina",
@@ -569,6 +842,10 @@
     "high": 79.67,
     "name": "Camper Mädchen Right K800626 Ballerina",
     "notified": 42.85
+  },
+  "camper mädchen right k800673ballerina": {
+    "high": 48.12,
+    "name": "Camper Mädchen Right K800673Ballerina"
   },
   "camper oruga": {
     "high": 136.14,
@@ -587,7 +864,7 @@
     "name": "Camper Pelotas Ariel Unisex-Kinder Sneakers"
   },
   "camper pelotas xl herren eu": {
-    "high": 70.08,
+    "high": 70.19,
     "name": "Camper Pelotas XL Herren EU"
   },
   "camper peu cami damen sneakers": {
@@ -596,7 +873,8 @@
   },
   "camper peu cami, men casual shoes": {
     "high": 144.41,
-    "name": "Camper Peu Cami, Men Casual Shoes"
+    "name": "Camper Peu Cami, Men Casual Shoes",
+    "notified": 83.11
   },
   "camper peu fw": {
     "high": 69.58,
@@ -607,12 +885,24 @@
     "name": "Camper PEU Path"
   },
   "camper peu pista k300285-009 stiefeletten herren": {
-    "high": 114.41,
+    "high": 114.96,
     "name": "Camper Peu pista K300285-009 Stiefeletten Herren"
+  },
+  "camper peu senda 18290-002, herren sneaker, weiss, (muffler pau/senda oliva ), eu 44": {
+    "high": 68.2,
+    "name": "Camper Peu Senda 18290-002, Herren Sneaker, weiss, (Muffler Pau/Senda Oliva ), EU 44"
+  },
+  "camper rebound silver bicho": {
+    "high": 50.56,
+    "name": "Camper Rebound Silver Bicho"
   },
   "camper right nina größe 38 weiß (light beige)": {
     "high": 75.0,
     "name": "Camper Right Nina Größe 38 Weiß (light beige)"
+  },
+  "camper right, kids - moccasin/ballerina, multi - assorted, 26, (eu)": {
+    "high": 46.45,
+    "name": "Camper Right, Kids - Moccasin/Ballerina, Multi - Assorted, 26, (EU)"
   },
   "camper runner k21 k100988, herren-sneaker": {
     "high": 79.99,
@@ -622,27 +912,72 @@
     "high": 89.0,
     "name": "Camper Schnürsenkel, Nicoleta, Schwarz"
   },
+  "camper trisha, women moccasin/ballerina": {
+    "high": 171.43,
+    "name": "Camper Trisha, Women Moccasin/Ballerina",
+    "notified": 86.2
+  },
+  "camper unisex baby bicho k800580t-strap sandal": {
+    "high": 69.58,
+    "name": "Camper Unisex Baby Bicho K800580T-Strap Sandal"
+  },
   "camper unisex baby brutus k900291ankle boot": {
     "high": 79.67,
     "name": "Camper Unisex Baby Brutus K900291Ankle Boot",
     "notified": 35.59
+  },
+  "camper unisex kinder bicho k800628 t-strap sandal": {
+    "high": 65.54,
+    "name": "Camper Unisex Kinder Bicho K800628 T-Strap Sandal",
+    "notified": 33.28
   },
   "camper unisex kinder brutus k900320chelsea bootie": {
     "high": 99.83,
     "name": "Camper Unisex Kinder Brutus K900320Chelsea Bootie",
     "notified": 51.64
   },
+  "camper unisex kinder compas k800416boat shoe": {
+    "high": 45.01,
+    "name": "Camper Unisex Kinder Compas K800416Boat Shoe"
+  },
+  "camper unisex kinder ergo k900324sneaker": {
+    "high": 43.91,
+    "name": "Camper Unisex Kinder Ergo K900324Sneaker"
+  },
   "camper unisex kinder kiddo k900363 lace up bootie": {
     "high": 75.5,
     "name": "Camper Unisex Kinder Kiddo K900363 Lace Up Bootie"
+  },
+  "camper unisex kinder kiddo k900398 wallabee bootie": {
+    "high": 47.54,
+    "name": "Camper Unisex Kinder Kiddo K900398 Wallabee Bootie"
   },
   "camper unisex kinder norte k900150lace up bootie": {
     "high": 58.9,
     "name": "Camper Unisex Kinder Norte K900150Lace Up Bootie"
   },
+  "camper unisex kinder peu cami 80003slip on": {
+    "high": 79.67,
+    "name": "Camper Unisex Kinder Peu Cami 80003Slip on",
+    "notified": 40.01
+  },
   "camper unisex kinder peu cami k900326chelsea boot": {
     "high": 60.92,
     "name": "Camper Unisex Kinder Peu Cami K900326Chelsea Boot"
+  },
+  "camper unisex kinder peu cami k900387 bootie": {
+    "high": 79.67,
+    "name": "Camper Unisex Kinder Peu Cami K900387 Bootie",
+    "notified": 44.44
+  },
+  "camper unisex kinder runner four kids-k900261 ankle boot": {
+    "high": 48.32,
+    "name": "Camper Unisex Kinder Runner Four Kids-k900261 Ankle Boot"
+  },
+  "dr. martens 101 virginia dm30700001, womens bovver boots, black, 36 eu": {
+    "high": 190.58,
+    "name": "Dr. Martens 101 Virginia DM30700001, Womens bovver boots, black, 36 EU",
+    "notified": 100.54
   },
   "dr. martens 42329001 damen flache sandalen glattleder in schwarz - gr. 37": {
     "high": 159.99,
@@ -670,8 +1005,24 @@
     "name": "Dr. Martens Herren 1461 Oxford"
   },
   "dr. martens mädchen sandals eu": {
-    "high": 119.95,
+    "high": 120.0,
     "name": "Dr. Martens Mädchen sandals EU"
+  },
+  "dr. martens men's 31096001boots": {
+    "high": 105.26,
+    "name": "Dr. Martens Men's 31096001boots"
+  },
+  "dr. martens unisex brookline muleholzschuh": {
+    "high": 75.3,
+    "name": "Dr. Martens Unisex Brookline MuleHolzschuh"
+  },
+  "dr. martens unisex erwachsene halbschuhe dunkelbraun 39": {
+    "high": 110.3,
+    "name": "Dr. Martens Unisex Erwachsene Halbschuhe Dunkelbraun 39"
+  },
+  "dr. martens unisex kinder moccasins, black smooth, 40 eu": {
+    "high": 125.1,
+    "name": "Dr. Martens Unisex Kinder Moccasins, Black Smooth, 40 EU"
   },
   "dr. martens unisex kinder tassel loafer bootsschuh": {
     "high": 95.29,
@@ -680,6 +1031,10 @@
   "steve madden damen slipper": {
     "high": 71.3,
     "name": "Steve Madden Damen Slipper"
+  },
+  "steve madden damen stiefel": {
+    "high": 138.1,
+    "name": "Steve Madden Damen Stiefel"
   },
   "steve madden damen stiefeletten vivianne": {
     "high": 63.48,
