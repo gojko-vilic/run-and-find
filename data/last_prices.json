@@ -63,7 +63,7 @@
         "in_stock": false
       },
       "Run'n'more|1013A162-400": {
-        "price": 25599.0,
+        "price": 31999.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69809398-asics-patike-metaspeed-sky-tokyo",
         "in_stock": false
@@ -110,7 +110,7 @@
         "in_stock": false
       },
       "Run'n'more|1013A170-101": {
-        "price": 23199.0,
+        "price": 28999.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69867804-asics-patike-megablast",
         "in_stock": true
@@ -397,13 +397,13 @@
         "price": 23499.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69811291-nike-patike-vomero-plus",
-        "in_stock": false
+        "in_stock": true
       },
       "Sportvision|HV8150-111": {
         "price": 23499.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70090525-nike-vomero-plus",
-        "in_stock": false
+        "in_stock": true
       },
       "Extra Sports|HV8150-801": {
         "price": 13999.0,
@@ -520,7 +520,7 @@
         "in_stock": false
       },
       "Run'n'more|HV8150-200": {
-        "price": 18799.0,
+        "price": 23499.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69873812-nike-patike-nike-vomero-plus",
         "in_stock": true
@@ -555,13 +555,13 @@
         "in_stock": true
       },
       "Sportvision|FD8311-402": {
-        "price": 23999.0,
+        "price": 29999.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70097205-nike-air-zoom-alphafly-3",
         "in_stock": false
       },
       "Run'n'more|FD8311-402": {
-        "price": 23999.0,
+        "price": 29999.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69817727-nike-patike-air-zoom-alphafly-3",
         "in_stock": false
@@ -644,7 +644,7 @@
     "name": "Nike VAPORFLY 4",
     "offers": {
       "Run'n'more|IM8068-999": {
-        "price": 19199.0,
+        "price": 23999.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69786021-nike-patike-vaporfly-4",
         "in_stock": true
@@ -665,10 +665,10 @@
         "price": 22999.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70083330-nike-zoomx-vaporfly-next-4",
-        "in_stock": false
+        "in_stock": true
       },
       "Sportvision|IM8203-400": {
-        "price": 19199.0,
+        "price": 23999.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70100372-nike-vaporfly-4",
         "in_stock": true
@@ -698,15 +698,21 @@
         "in_stock": false
       },
       "Run'n'more|IQ7313-200": {
-        "price": 19999.0,
+        "price": 24999.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69788710-nike-patike-vaporfly-4-x-renegade",
         "in_stock": true
       },
       "Run'n'more|IM8203-400": {
-        "price": 19199.0,
+        "price": 23999.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69819147-nike-patike-vaporfly-4",
+        "in_stock": true
+      },
+      "Extra Sports|HF6414-300": {
+        "price": 22999.0,
+        "currency": "RSD",
+        "store_url": "https://www.extrasports.com/SRB_rs/patike/386564-nike-patike-zoomx-vaporfly-next-4",
         "in_stock": true
       }
     }
@@ -733,13 +739,13 @@
         "in_stock": true
       },
       "Sportvision|IW2349-001": {
-        "price": 13649.0,
+        "price": 19499.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70098923-nike-air-zoom-pegasus-42",
         "in_stock": true
       },
       "Run'n'more|IW2349-001": {
-        "price": 15599.0,
+        "price": 19499.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69818728-nike-patike-air-zoom-pegasus-42",
         "in_stock": true
@@ -793,7 +799,7 @@
         "in_stock": true
       },
       "Sportvision|IB1873-006": {
-        "price": 12599.0,
+        "price": 17999.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70097055-nike-pegasus-42",
         "in_stock": true
@@ -817,10 +823,10 @@
         "in_stock": true
       },
       "Run'n'more|IB1873-702": {
-        "price": 11199.0,
+        "price": 13999.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69788650-nike-patike-air-zoom-pegasus-42",
-        "in_stock": true
+        "in_stock": false
       },
       "Extra Sports|IB1873-102": {
         "price": 14399.0,
@@ -876,7 +882,7 @@
         "in_stock": false
       },
       "Sportvision|FN8454-404": {
-        "price": 15399.0,
+        "price": 21999.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70092917-nike-zoom-fly-6",
         "in_stock": true
@@ -924,7 +930,7 @@
         "in_stock": true
       },
       "Sportvision|IQ0666-500": {
-        "price": 15399.0,
+        "price": 21999.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70149590-nike-zoom-fly-6-rsg",
         "in_stock": true
@@ -988,7 +994,7 @@
         "in_stock": false
       },
       "Sportvision|1162030-BBLC": {
-        "price": 11999.0,
+        "price": 14999.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70069632-hoka-clifton-10",
         "in_stock": true
@@ -1039,13 +1045,13 @@
         "in_stock": true
       },
       "Sportvision|1168724-NZS": {
-        "price": 15199.0,
+        "price": 18999.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70074159-hoka-rocket-x-3",
         "in_stock": false
       },
       "Run'n'more|1168724-NZS": {
-        "price": 15199.0,
+        "price": 18999.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69786892-hoka-patike-rocket-x-3",
         "in_stock": false
@@ -1104,7 +1110,7 @@
         "in_stock": true
       },
       "Run'n'more|1168720-CRYV": {
-        "price": 19199.0,
+        "price": 23999.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69867717-hoka-patike-mach-x-3",
         "in_stock": true
@@ -1139,7 +1145,7 @@
         "in_stock": false
       },
       "Sportvision|1171927-CRBN": {
-        "price": 23099.0,
+        "price": 32999.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70149917-hoka-cielo-x13-0",
         "in_stock": true
@@ -1252,7 +1258,7 @@
     "name": "Mizuno WAVE HORIZON 9",
     "offers": {
       "Sportvision|J1GC262651": {
-        "price": 15399.0,
+        "price": 21999.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70144884-mizuno-wave-skyrise-7",
         "in_stock": true
@@ -1341,7 +1347,7 @@
     "price": 28792.0,
     "currency": "RSD",
     "name": "Wellensteyn - Crna muška jakna",
-    "in_stock": false
+    "in_stock": true
   },
   "https://www.fashionandfriends.com/rs/wellensteyn-crna-muska-jakna-wemolm-719-sw/": {
     "price": 28792.0,
