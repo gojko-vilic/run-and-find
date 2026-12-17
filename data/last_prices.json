@@ -81,7 +81,7 @@
         "in_stock": false
       },
       "Sportvision|1013A162-400": {
-        "price": 31999.0,
+        "price": 25599.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70088219-asics-metaspeed-sky-tokyo",
         "in_stock": false
@@ -186,7 +186,7 @@
     "name": "Adidas ADIZERO EVO SL",
     "offers": {
       "Sportvision|KJ2521": {
-        "price": 17599.0,
+        "price": 14079.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70092400-adidas-adizero-evo-sl",
         "in_stock": false
@@ -222,7 +222,7 @@
         "in_stock": false
       },
       "Sportvision|KI4542": {
-        "price": 17599.0,
+        "price": 14079.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70096872-adidas-adizero-evo-sl",
         "in_stock": true
@@ -240,13 +240,13 @@
         "in_stock": true
       },
       "ET Sport|KI6901": {
-        "price": 11321.0,
+        "price": 12029.0,
         "currency": "RSD",
         "store_url": "https://www.etsport.rs/patike-za-trcanje/33985-patike-adidas-adizero-evo-sl-woven-m",
         "in_stock": true
       },
       "ET Sport|KI6927": {
-        "price": 10614.0,
+        "price": 11277.0,
         "currency": "RSD",
         "store_url": "https://www.etsport.rs/patike-za-trcanje/33630-patike-adidas-adizero-evo-sl-woven-m",
         "in_stock": true
@@ -400,7 +400,7 @@
         "in_stock": true
       },
       "Sportvision|HV8150-111": {
-        "price": 23499.0,
+        "price": 18799.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70090525-nike-vomero-plus",
         "in_stock": true
@@ -514,7 +514,7 @@
         "in_stock": true
       },
       "Sportvision|HV8150-300": {
-        "price": 23499.0,
+        "price": 18799.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70059920-nike-vomero-plus",
         "in_stock": false
@@ -526,7 +526,7 @@
         "in_stock": true
       },
       "Sportvision|HV8150-200": {
-        "price": 23499.0,
+        "price": 18799.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70158618-nike-vomero-plus",
         "in_stock": true
@@ -555,7 +555,7 @@
         "in_stock": true
       },
       "Sportvision|FD8311-402": {
-        "price": 29999.0,
+        "price": 23999.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70097205-nike-air-zoom-alphafly-3",
         "in_stock": false
@@ -591,10 +591,10 @@
         "in_stock": false
       },
       "Sportvision|FD8311-800": {
-        "price": 23999.0,
+        "price": 29999.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70078305-nike-air-zoom-alphafly-next-3",
-        "in_stock": false
+        "in_stock": true
       },
       "Run'n'more|FD8311-800": {
         "price": 29999.0,
@@ -662,19 +662,19 @@
         "in_stock": false
       },
       "Sportvision|HF6414-300": {
-        "price": 22999.0,
+        "price": 18399.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70083330-nike-zoomx-vaporfly-next-4",
         "in_stock": true
       },
       "Sportvision|IM8203-400": {
-        "price": 23999.0,
+        "price": 19199.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70100372-nike-vaporfly-4",
         "in_stock": true
       },
       "Sportvision|IM8068-999": {
-        "price": 23999.0,
+        "price": 19199.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70067460-nike-vaporfly-4",
         "in_stock": true
@@ -686,7 +686,7 @@
         "in_stock": true
       },
       "Sportvision|HF6414-800": {
-        "price": 23999.0,
+        "price": 19199.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70077310-nike-zoomx-vaporfly-4",
         "in_stock": true
@@ -739,7 +739,7 @@
         "in_stock": true
       },
       "Sportvision|IW2349-001": {
-        "price": 19499.0,
+        "price": 15599.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70098923-nike-air-zoom-pegasus-42",
         "in_stock": true
@@ -757,7 +757,7 @@
         "in_stock": true
       },
       "Sportvision|IV6292-451": {
-        "price": 14999.0,
+        "price": 11999.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70091722-nike-pegasus-42",
         "in_stock": true
@@ -777,11 +777,11 @@
       "Run'n'more|IB1873-008": {
         "price": 17999.0,
         "currency": "RSD",
-        "store_url": "https://www.runnmore.com/patike/69814205-nike-patike-air-zoom-pegasus-42",
+        "store_url": "https://www.runnmore.com/patike/69814205-nike-patike-pegasus-42",
         "in_stock": true
       },
       "Sportvision|IB1873-008": {
-        "price": 17999.0,
+        "price": 14399.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70094405-nike-pegasus-42",
         "in_stock": true
@@ -795,11 +795,11 @@
       "Run'n'more|IB1873-006": {
         "price": 17999.0,
         "currency": "RSD",
-        "store_url": "https://www.runnmore.com/patike/69817579-nike-patike-air-zoom-pegasus-42",
+        "store_url": "https://www.runnmore.com/patike/69817579-nike-patike-pegasus-42",
         "in_stock": true
       },
       "Sportvision|IB1873-006": {
-        "price": 17999.0,
+        "price": 14399.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70097055-nike-pegasus-42",
         "in_stock": true
@@ -826,7 +826,7 @@
         "price": 13999.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69788650-nike-patike-air-zoom-pegasus-42",
-        "in_stock": false
+        "in_stock": true
       },
       "Extra Sports|IB1873-102": {
         "price": 14399.0,
@@ -835,7 +835,7 @@
         "in_stock": true
       },
       "Đak Sport|IB1873-500": {
-        "price": 11999.0,
+        "price": 11399.0,
         "currency": "RSD",
         "store_url": "https://www.djaksport.com/nike-patike-air-zoom-pegasus-42-za-muskarce-ib1873-500",
         "in_stock": true
@@ -870,7 +870,7 @@
         "in_stock": false
       },
       "Sportvision|IW1246-099": {
-        "price": 17999.0,
+        "price": 14399.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70087102-nike-zoom-fly-6",
         "in_stock": false
@@ -994,13 +994,13 @@
         "in_stock": false
       },
       "Sportvision|1162030-BBLC": {
-        "price": 14999.0,
+        "price": 11999.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70069632-hoka-clifton-10",
         "in_stock": true
       },
       "Sportvision|1162030-PTYG": {
-        "price": 14999.0,
+        "price": 11999.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70069667-hoka-clifton-10",
         "in_stock": false
@@ -1045,7 +1045,7 @@
         "in_stock": true
       },
       "Sportvision|1168724-NZS": {
-        "price": 18999.0,
+        "price": 15199.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70074159-hoka-rocket-x-3",
         "in_stock": false
@@ -1057,7 +1057,7 @@
         "in_stock": false
       },
       "Sportvision|1168724-BNNN": {
-        "price": 29999.0,
+        "price": 23999.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70149938-hoka-rocket-x-3",
         "in_stock": true
@@ -1098,13 +1098,13 @@
         "in_stock": false
       },
       "Sportvision|1168720-NZS": {
-        "price": 17999.0,
+        "price": 14399.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70074139-hoka-mach-x-3",
         "in_stock": false
       },
       "Sportvision|1168720-CRYV": {
-        "price": 23999.0,
+        "price": 19199.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70149903-hoka-mach-x-3",
         "in_stock": true
@@ -1139,13 +1139,13 @@
         "in_stock": true
       },
       "Sportvision|1171927-NYZ": {
-        "price": 24499.0,
+        "price": 19599.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70074164-hoka-cielo-x1-3-0",
         "in_stock": false
       },
       "Sportvision|1171927-CRBN": {
-        "price": 32999.0,
+        "price": 26399.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70149917-hoka-cielo-x13-0",
         "in_stock": true
@@ -1216,7 +1216,7 @@
     "price": 199.95,
     "currency": "EUR",
     "name": "New Balance Herren FuelCell Supercomp Elite V5Laufschuh",
-    "in_stock": false
+    "in_stock": true
   },
   "https://www.amazon.de/dp/B0DN3Q5B49": {
     "price": 133.97,
@@ -1258,7 +1258,7 @@
     "name": "Mizuno WAVE HORIZON 9",
     "offers": {
       "Sportvision|J1GC262651": {
-        "price": 21999.0,
+        "price": 17599.0,
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70144884-mizuno-wave-skyrise-7",
         "in_stock": true
@@ -1314,16 +1314,10 @@
     "in_stock": true
   },
   "https://www.amazon.de/dp/B0GWZNDHLG": {
-    "price": 155.99,
+    "price": 190.06,
     "currency": "EUR",
     "name": "Nike Vaporfly 4 Herren Straßenrennschuhe (Barely Green/Volt Tint/Sapphire/Black Spruce)",
-    "in_stock": false
-  },
-  "https://www.amazon.de/dp/B0GWZLWDF9": {
-    "price": 155.99,
-    "currency": "EUR",
-    "name": "Nike Vaporfly 4 Herren Straßenrennschuhe (Barely Green/Volt Tint/Sapphire/Black Spruce)",
-    "in_stock": false
+    "in_stock": true
   },
   "https://www.amazon.de/dp/B0F4LTD5S5": {
     "price": null,
@@ -1347,7 +1341,7 @@
     "price": 28792.0,
     "currency": "RSD",
     "name": "Wellensteyn - Crna muška jakna",
-    "in_stock": true
+    "in_stock": false
   },
   "https://www.fashionandfriends.com/rs/wellensteyn-crna-muska-jakna-wemolm-719-sw/": {
     "price": 28792.0,
