@@ -198,7 +198,7 @@
         "in_stock": true
       },
       "Intersport|KI9874": {
-        "price": 14079.0,
+        "price": 12319.0,
         "currency": "RSD",
         "store_url": "https://www.intersport.rs/patike-za-trcanje/muske-patike-adidas-adizero-evo-sl-m.html",
         "in_stock": true
@@ -240,19 +240,19 @@
         "in_stock": true
       },
       "ET Sport|KI6901": {
-        "price": 12029.0,
+        "price": 11321.0,
         "currency": "RSD",
         "store_url": "https://www.etsport.rs/patike-za-trcanje/33985-patike-adidas-adizero-evo-sl-woven-m",
         "in_stock": true
       },
       "ET Sport|KI6927": {
-        "price": 11277.0,
+        "price": 10614.0,
         "currency": "RSD",
         "store_url": "https://www.etsport.rs/patike-za-trcanje/33630-patike-adidas-adizero-evo-sl-woven-m",
         "in_stock": true
       },
       "Trendmaker|KJ0430": {
-        "price": 14079.0,
+        "price": 12319.0,
         "currency": "RSD",
         "store_url": "https://www.trendmaker.rs/patike-za-trcanje/muske-patike-za-trcanje-adidas-adizero-evo-sl-exo-m.html",
         "in_stock": true
@@ -270,7 +270,7 @@
         "in_stock": true
       },
       "Trendmaker|JP7149": {
-        "price": 14079.0,
+        "price": 12319.0,
         "currency": "RSD",
         "store_url": "https://www.trendmaker.rs/patike-za-trcanje/muske-patike-za-trcanje-adidas-adizero-evo-sl-m-1.html",
         "in_stock": true
@@ -381,6 +381,24 @@
         "currency": "RSD",
         "store_url": "https://www.n-sport.net/patike-za-trcanje/muske-patike-za-trcanje-puma-deviate-nitro-4.html",
         "in_stock": true
+      },
+      "N Sport|312123-19": {
+        "price": 12959.0,
+        "currency": "RSD",
+        "store_url": "https://www.n-sport.net/patike-za-trcanje/muske-patike-za-trcanje-puma-deviate-nitro-4-2.html",
+        "in_stock": true
+      },
+      "N Sport|312123-23": {
+        "price": 12959.0,
+        "currency": "RSD",
+        "store_url": "https://www.n-sport.net/patike-za-trcanje/muske-patike-puma-deviate-nitro-4-1.html",
+        "in_stock": true
+      },
+      "N Sport|312123-14": {
+        "price": 12000.0,
+        "currency": "RSD",
+        "store_url": "https://www.n-sport.net/patike-za-trcanje/muske-patike-za-trcanje-puma-deviate-nitro-4-1.html",
+        "in_stock": true
       }
     }
   },
@@ -454,7 +472,7 @@
         "in_stock": false
       },
       "Buzz|IR7550-030": {
-        "price": 15199.0,
+        "price": 18999.0,
         "currency": "RSD",
         "store_url": "https://www.buzzsneakers.rs/patike/363265-nike-patike-vomero-plus",
         "in_stock": true
@@ -650,7 +668,7 @@
         "in_stock": true
       },
       "Intersport|IM8203-001": {
-        "price": 23099.0,
+        "price": 19799.0,
         "currency": "RSD",
         "store_url": "https://www.intersport.rs/patike-za-trcanje/muske-patike-za-trcanje-nike-zoomx-vaporfly-next-4-fk.html",
         "in_stock": true
@@ -1225,7 +1243,7 @@
     "in_stock": true
   },
   "https://www.amazon.de/dp/B0DN3TBCGX": {
-    "price": 123.95,
+    "price": 133.97,
     "currency": "EUR",
     "name": "HOKA Herren Laufschuhe",
     "in_stock": true
@@ -1311,7 +1329,7 @@
     "price": 142.65,
     "currency": "EUR",
     "name": "adidas ADIZERO EVO SL M",
-    "in_stock": true
+    "in_stock": false
   },
   "https://www.amazon.de/dp/B0GWZNDHLG": {
     "price": 190.06,
@@ -1341,7 +1359,7 @@
     "price": 28792.0,
     "currency": "RSD",
     "name": "Wellensteyn - Crna muška jakna",
-    "in_stock": false
+    "in_stock": true
   },
   "https://www.fashionandfriends.com/rs/wellensteyn-crna-muska-jakna-wemolm-719-sw/": {
     "price": 28792.0,
