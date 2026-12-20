@@ -102,7 +102,7 @@
   "camper damen dana k201489fisherman": {
     "high": 161.34,
     "name": "Camper Damen Dana K201489Fisherman",
-    "notified": 79.42
+    "notified": 66.95
   },
   "camper damen drift k201161 sneaker": {
     "high": 136.14,
@@ -205,6 +205,11 @@
     "name": "Camper Damen MilOxford",
     "notified": 72.3
   },
+  "camper damen modern ankle bootstiefelette": {
+    "high": 242.02,
+    "name": "Camper Damen Modern Ankle BootStiefelette",
+    "notified": 114.89
+  },
   "camper damen niki k400712ankle boot": {
     "high": 221.84,
     "name": "Camper Damen Niki K400712Ankle Boot",
@@ -251,8 +256,7 @@
   },
   "camper damen pelotas flota up k201727x-strap sandal": {
     "high": 136.14,
-    "name": "Camper Damen Pelotas Flota Up K201727X-Strap Sandal",
-    "notified": 71.8
+    "name": "Camper Damen Pelotas Flota Up K201727X-Strap Sandal"
   },
   "camper damen pelotas soller k201608sneaker": {
     "high": 75.64,
@@ -287,8 +291,9 @@
     "notified": 104.72
   },
   "camper damen peu cami k400676ankle boot": {
-    "high": 117.98,
-    "name": "Camper Damen Peu Cami K400676Ankle Boot"
+    "high": 181.51,
+    "name": "Camper Damen Peu Cami K400676Ankle Boot",
+    "notified": 88.74
   },
   "camper damen peu cami-k201477 sneaker": {
     "high": 176.47,
@@ -327,10 +332,19 @@
     "high": 74.08,
     "name": "Camper Damen Peu Roda K400742Sneaker Bootie"
   },
+  "camper damen peu touring k200877sneaker": {
+    "high": 83.04,
+    "name": "Camper Damen Peu Touring K200877Sneaker"
+  },
   "camper damen peu touring k201838mary jane": {
     "high": 115.97,
     "name": "Camper Damen Peu Touring K201838Mary Jane",
     "notified": 67.0
+  },
+  "camper damen right isla k201926x-strap sandal": {
+    "high": 136.14,
+    "name": "Camper Damen Right Isla K201926X-Strap Sandal",
+    "notified": 64.61
   },
   "camper damen right nina 21735 strap": {
     "high": 121.01,
@@ -402,6 +416,10 @@
     "high": 136.14,
     "name": "Camper Damen Runner Up Sneaker, 8 US",
     "notified": 64.74
+  },
+  "camper damen runner up-k200508 sneaker": {
+    "high": 72.44,
+    "name": "Camper Damen Runner Up-k200508 Sneaker"
   },
   "camper damen runner up-k200645 sneaker": {
     "high": 141.18,
@@ -494,6 +512,10 @@
     "high": 107.47,
     "name": "Camper Herren Brutus K300245Medium Lace Boot"
   },
+  "camper herren brutus k300427ankle boot": {
+    "high": 103.46,
+    "name": "Camper Herren Brutus K300427Ankle Boot"
+  },
   "camper herren brutus k300444ankle boot": {
     "high": 107.72,
     "name": "Camper Herren Brutus K300444Ankle Boot"
@@ -543,7 +565,7 @@
     "name": "Camper Herren Drift K100876 Sneaker"
   },
   "camper herren drift k100876sneaker": {
-    "high": 75.78,
+    "high": 82.26,
     "name": "Camper Herren Drift K100876Sneaker"
   },
   "camper herren ground k300405 basket bootie": {
@@ -612,6 +634,10 @@
     "high": 78.17,
     "name": "Camper Herren Path K100886Sneaker"
   },
+  "camper herren pelotas athens k100943sneaker": {
+    "high": 65.9,
+    "name": "Camper Herren Pelotas Athens K100943Sneaker"
+  },
   "camper herren pelotas athens k100944sneaker": {
     "high": 78.66,
     "name": "Camper Herren Pelotas Athens K100944Sneaker"
@@ -637,7 +663,7 @@
     "name": "Camper Herren Pelotas Xlf K100545 Sneaker"
   },
   "camper herren pelotas xlf k100752sneaker": {
-    "high": 84.91,
+    "high": 84.98,
     "name": "Camper Herren Pelotas Xlf K100752Sneaker"
   },
   "camper herren pelotas xlf k101019sneaker": {
@@ -665,7 +691,7 @@
     "name": "Camper Herren Peu Cami K300192 Ankle Boot"
   },
   "camper herren peu path+ k101114basket": {
-    "high": 74.51,
+    "high": 90.76,
     "name": "Camper Herren Peu Path+ K101114Basket"
   },
   "camper herren peu pista gm k300417ankle boot": {
@@ -687,6 +713,10 @@
   "camper herren peu touring k100855sneaker": {
     "high": 88.03,
     "name": "Camper Herren Peu Touring K100855Sneaker"
+  },
+  "camper herren peu touring k100977sneaker": {
+    "high": 76.67,
+    "name": "Camper Herren Peu Touring K100977Sneaker"
   },
   "camper herren peu touring k101083sneaker": {
     "high": 82.25,
@@ -794,6 +824,10 @@
     "high": 41.34,
     "name": "Camper Jungen Bicho 80372Fisherman"
   },
+  "camper jungen bicho k8006722-strap sandal": {
+    "high": 50.56,
+    "name": "Camper Jungen Bicho K8006722-Strap Sandal"
+  },
   "camper jungen drift trail k800548sneaker": {
     "high": 50.63,
     "name": "Camper Jungen Drift Trail K800548Sneaker"
@@ -818,6 +852,10 @@
   "camper jungen pursuit k900197camper boys pursuit kids stiefelette, navy, 31 eu": {
     "high": 50.89,
     "name": "Camper Jungen Pursuit K900197Camper Boys Pursuit Kids Stiefelette, Navy, 31 EU"
+  },
+  "camper jungen runner four k800247sneaker": {
+    "high": 45.61,
+    "name": "Camper Jungen Runner Four K800247Sneaker"
   },
   "camper jungen runner four k800319 sneaker": {
     "high": 85.72,
@@ -940,12 +978,16 @@
     "name": "Camper PEU Path"
   },
   "camper peu pista k300285-009 stiefeletten herren": {
-    "high": 115.68,
+    "high": 127.33,
     "name": "Camper Peu pista K300285-009 Stiefeletten Herren"
   },
   "camper peu senda 18290-002, herren sneaker, weiss, (muffler pau/senda oliva ), eu 44": {
     "high": 68.2,
     "name": "Camper Peu Senda 18290-002, Herren Sneaker, weiss, (Muffler Pau/Senda Oliva ), EU 44"
+  },
+  "camper peu touring k300477 herren sneaker": {
+    "high": 72.64,
+    "name": "Camper Peu Touring K300477 Herren Sneaker"
   },
   "camper rebound silver bicho": {
     "high": 50.56,
