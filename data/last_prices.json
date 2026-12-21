@@ -1243,7 +1243,7 @@
     "in_stock": true
   },
   "https://www.amazon.de/dp/B0DN3TBCGX": {
-    "price": 133.97,
+    "price": 133.98,
     "currency": "EUR",
     "name": "HOKA Herren Laufschuhe",
     "in_stock": true
@@ -1353,7 +1353,7 @@
     "price": 28792.0,
     "currency": "RSD",
     "name": "Wellensteyn - Crna muška jakna",
-    "in_stock": true
+    "in_stock": false
   },
   "https://www.fashionandfriends.com/rs/wellensteyn-crna-muska-jakna-wemolm-719-sw/": {
     "price": 28792.0,
