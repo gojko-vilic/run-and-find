@@ -472,7 +472,7 @@
         "in_stock": false
       },
       "Buzz|IR7550-030": {
-        "price": 18999.0,
+        "price": 17099.0,
         "currency": "RSD",
         "store_url": "https://www.buzzsneakers.rs/patike/363265-nike-patike-vomero-plus",
         "in_stock": true
@@ -548,6 +548,12 @@
         "currency": "RSD",
         "store_url": "https://www.sportvision.rs/patike/70158618-nike-vomero-plus",
         "in_stock": false
+      },
+      "N Sport|HV8150-200": {
+        "price": 23499.0,
+        "currency": "RSD",
+        "store_url": "https://www.n-sport.net/patike-za-trcanje/muske-patike-nike-vomero-plus.html",
+        "in_stock": true
       }
     }
   },
@@ -1353,7 +1359,7 @@
     "price": 28792.0,
     "currency": "RSD",
     "name": "Wellensteyn - Crna muška jakna",
-    "in_stock": true
+    "in_stock": false
   },
   "https://www.fashionandfriends.com/rs/wellensteyn-crna-muska-jakna-wemolm-719-sw/": {
     "price": 28792.0,
