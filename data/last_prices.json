@@ -342,7 +342,7 @@
         "in_stock": true
       },
       "Đak Sport|JP7149": {
-        "price": 13999.0,
+        "price": 14079.0,
         "currency": "RSD",
         "store_url": "https://www.djaksport.com/adidas-patike-adizero-evo-sl-za-muskarce-jp7149",
         "in_stock": true
@@ -588,7 +588,7 @@
         "price": 29999.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69817727-nike-patike-air-zoom-alphafly-3",
-        "in_stock": false
+        "in_stock": true
       },
       "Intersport|FD8311-003": {
         "price": 27649.0,
@@ -1249,7 +1249,7 @@
     "in_stock": true
   },
   "https://www.amazon.de/dp/B0DN3TBCGX": {
-    "price": 133.97,
+    "price": 133.98,
     "currency": "EUR",
     "name": "HOKA Herren Laufschuhe",
     "in_stock": true
