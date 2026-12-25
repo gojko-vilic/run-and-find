@@ -107,6 +107,10 @@
     "name": "Camper Damen Casi Myra K201083Ballet Flat",
     "notified": 67.97
   },
+  "camper damen casi myra k201253ballerina": {
+    "high": 141.18,
+    "name": "Camper Damen Casi Myra K201253Ballerina"
+  },
   "camper damen casi myra k201629mary jane": {
     "high": 73.98,
     "name": "Camper Damen Casi Myra K201629Mary Jane"
@@ -157,7 +161,7 @@
     "notified": 84.48
   },
   "camper damen juddie k201003oxford-schuh": {
-    "high": 71.29,
+    "high": 71.4,
     "name": "Camper Damen Juddie K201003Oxford-Schuh"
   },
   "camper damen k201392 pelotas xlf sneaker": {
@@ -166,7 +170,7 @@
     "notified": 61.72
   },
   "camper damen katie chelsea boots stiefel": {
-    "high": 155.0,
+    "high": 156.3,
     "name": "Camper Damen Katie Chelsea Boots Stiefel"
   },
   "camper damen katiemary jane halbschuhe": {
@@ -263,6 +267,11 @@
     "name": "Camper Damen Oruga Up-k201509 Sandal",
     "notified": 72.3
   },
+  "camper damen oruga up-k201544 sandal": {
+    "high": 136.14,
+    "name": "Camper Damen Oruga Up-k201544 Sandal",
+    "notified": 63.73
+  },
   "camper damen path k201542 sneaker": {
     "high": 70.85,
     "name": "Camper Damen Path K201542 Sneaker"
@@ -280,7 +289,7 @@
     "name": "Camper Damen Pelotas Athens K201826Sneaker"
   },
   "camper damen pelotas flota sandal k201607flip-flop": {
-    "high": 54.41,
+    "high": 74.75,
     "name": "Camper Damen Pelotas Flota Sandal K201607Flip-Flop"
   },
   "camper damen pelotas flota up k201726sandal": {
@@ -289,7 +298,8 @@
   },
   "camper damen pelotas flota up k201727x-strap sandal": {
     "high": 136.14,
-    "name": "Camper Damen Pelotas Flota Up K201727X-Strap Sandal"
+    "name": "Camper Damen Pelotas Flota Up K201727X-Strap Sandal",
+    "notified": 80.11
   },
   "camper damen pelotas soller k201608sneaker": {
     "high": 77.8,
@@ -371,7 +381,7 @@
     "name": "Camper Damen Peu Pista Gm K400771 Medium Boot"
   },
   "camper damen peu roda k400742sneaker bootie": {
-    "high": 74.08,
+    "high": 76.92,
     "name": "Camper Damen Peu Roda K400742Sneaker Bootie"
   },
   "camper damen peu touring k200877sneaker": {
@@ -406,6 +416,11 @@
     "high": 131.09,
     "name": "Camper Damen Right Nina K201364Ballet Flat",
     "notified": 74.84
+  },
+  "camper damen right nina k201402 ballerina": {
+    "high": 131.09,
+    "name": "Camper Damen Right Nina K201402 Ballerina",
+    "notified": 58.19
   },
   "camper damen right nina k201421 moccasin": {
     "high": 146.22,
@@ -502,6 +517,11 @@
     "high": 65.0,
     "name": "Camper Driftie K800386-001 Sneaker Kinder 36"
   },
+  "camper drybuck area dana": {
+    "high": 135.0,
+    "name": "Camper DRYBUCK Area Dana",
+    "notified": 67.95
+  },
   "camper gobi isla": {
     "high": 131.09,
     "name": "Camper GOBI ISLA",
@@ -548,7 +568,7 @@
     "name": "Camper Herren Beetle K101023Basket"
   },
   "camper herren beetle k101096basket": {
-    "high": 97.2,
+    "high": 99.73,
     "name": "Camper Herren Beetle K101096Basket"
   },
   "camper herren beetle k300327ankle boot": {
@@ -706,11 +726,11 @@
     "name": "Camper Herren Oxford"
   },
   "camper herren path k100886sneaker": {
-    "high": 78.17,
+    "high": 78.44,
     "name": "Camper Herren Path K100886Sneaker"
   },
   "camper herren pelotas athens k100943sneaker": {
-    "high": 65.9,
+    "high": 74.23,
     "name": "Camper Herren Pelotas Athens K100943Sneaker"
   },
   "camper herren pelotas athens k100944sneaker": {
@@ -772,6 +792,10 @@
   "camper herren peu path+ k101114basket": {
     "high": 90.76,
     "name": "Camper Herren Peu Path+ K101114Basket"
+  },
+  "camper herren peu pista gm k300417 ankle boot": {
+    "high": 91.36,
+    "name": "Camper Herren Peu Pista Gm K300417 Ankle Boot"
   },
   "camper herren peu pista gm k300417ankle boot": {
     "high": 122.84,
@@ -950,6 +974,10 @@
     "name": "Camper Jungen Runner Four K800319 Sneaker",
     "notified": 44.04
   },
+  "camper jungen runner four k800552sneaker": {
+    "high": 44.21,
+    "name": "Camper Jungen Runner Four K800552Sneaker"
+  },
   "camper jungen runner four kids sneaker, navy, 25 eu": {
     "high": 75.34,
     "name": "Camper Jungen Runner Four Kids Sneaker, Navy, 25 EU"
@@ -1024,7 +1052,8 @@
   },
   "camper mädchen right 80025 ballerina": {
     "high": 75.64,
-    "name": "Camper Mädchen Right 80025 Ballerina"
+    "name": "Camper Mädchen Right 80025 Ballerina",
+    "notified": 38.11
   },
   "camper mädchen right k800626 ballerina": {
     "high": 79.67,
@@ -1048,11 +1077,11 @@
     "name": "Camper Oruga-k100416 Herren Sandal"
   },
   "camper pelotas ariel damen oxford schnürhalbschuhe": {
-    "high": 75.9,
+    "high": 78.65,
     "name": "Camper Pelotas Ariel Damen Oxford Schnürhalbschuhe"
   },
   "camper pelotas ariel unisex-kinder sneakers": {
-    "high": 60.94,
+    "high": 62.24,
     "name": "Camper Pelotas Ariel Unisex-Kinder Sneakers"
   },
   "camper pelotas persil 18323, herren sneaker": {
@@ -1109,6 +1138,10 @@
   "camper right, kids - moccasin/ballerina, multi - assorted, 26, (eu)": {
     "high": 46.45,
     "name": "Camper Right, Kids - Moccasin/Ballerina, Multi - Assorted, 26, (EU)"
+  },
+  "camper runner four men sneaker dark gray 42 (eu)": {
+    "high": 81.07,
+    "name": "Camper Runner Four Men Sneaker Dark Gray 42 (EU)"
   },
   "camper runner four men sneaker medium green 44 (eu)": {
     "high": 79.15,
@@ -1230,10 +1263,18 @@
     "high": 89.9,
     "name": "Dr. Martens 42821300 Damen Flache Sandalen Glattleder in grün - Gr. 39"
   },
+  "dr. martens damen indicamary jane schuh": {
+    "high": 94.99,
+    "name": "Dr. Martens Damen IndicaMary Jane Schuh"
+  },
   "dr. martens dr martens 3989 smooth cherry 13844600 unisex-erwachsene schnürhalbschuhe": {
     "high": 191.59,
     "name": "Dr. Martens Dr Martens 3989 Smooth Cherry 13844600 Unisex-Erwachsene Schnürhalbschuhe",
     "notified": 108.82
+  },
+  "dr. martens elphie mj mary jane": {
+    "high": 81.99,
+    "name": "Dr. Martens ELPHIE MJ Mary Jane"
   },
   "dr. martens gryphon, unisex sandalen": {
     "high": 89.9,
@@ -1251,6 +1292,10 @@
     "high": 105.55,
     "name": "Dr. Martens Herren 3989 YsOxford"
   },
+  "dr. martens indica ii bex tech mary jane": {
+    "high": 94.99,
+    "name": "Dr. Martens Indica II Bex Tech Mary Jane"
+  },
   "dr. martens mädchen sandals eu": {
     "high": 120.0,
     "name": "Dr. Martens Mädchen sandals EU"
@@ -1258,6 +1303,14 @@
   "dr. martens men's 31096001boots": {
     "high": 107.4,
     "name": "Dr. Martens Men's 31096001boots"
+  },
+  "dr. martens penton loafer": {
+    "high": 88.99,
+    "name": "Dr. Martens Penton Loafer"
+  },
+  "dr. martens unisex adrian ys tassel loafer oxford": {
+    "high": 99.99,
+    "name": "Dr. Martens Unisex Adrian Ys Tassel Loafer Oxford"
   },
   "dr. martens unisex brookline muleholzschuh": {
     "high": 75.3,
@@ -1274,6 +1327,10 @@
   "dr. martens unisex kinder tassel loafer bootsschuh": {
     "high": 95.29,
     "name": "Dr. Martens Unisex Kinder Tassel Loafer Bootsschuh"
+  },
+  "dr. martens unisex-erwachsene zebzag anywair wl mules hausschuh": {
+    "high": 76.99,
+    "name": "Dr. Martens Unisex-Erwachsene Zebzag Anywair Wl Mules Hausschuh"
   },
   "steve madden damen lava04s1kniehohe stiefel": {
     "high": 132.35,

@@ -34,7 +34,7 @@
         "store_url": "https://www.sportvision.rs/patike/70081502-hoka-mach-7"
       },
       "Intersport|1171904-NZH": {
-        "price": 13999.0,
+        "price": 15999.0,
         "currency": "RSD",
         "store_url": "https://www.intersport.rs/patike-za-trcanje/muske-patike-za-trcanje-hoka-mach-7-1.html",
         "in_stock": true
@@ -42,7 +42,7 @@
     }
   },
   "https://www.runnmore.com/patike/69788780-adidas-patike-adizero-adios-pro-4": {
-    "price": 24999.0,
+    "price": 17999.0,
     "currency": "RSD",
     "name": "adidas Patike Adizero Adios Pro 4",
     "in_stock": false
@@ -63,7 +63,7 @@
         "in_stock": false
       },
       "Run'n'more|1013A162-400": {
-        "price": 31999.0,
+        "price": 24999.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69809398-asics-patike-metaspeed-sky-tokyo",
         "in_stock": false
@@ -98,7 +98,7 @@
     "name": "ASICS MEGABLAST",
     "offers": {
       "Run'n'more|1013A170-400": {
-        "price": 28999.0,
+        "price": 22999.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69807698-asics-patike-megablast",
         "in_stock": false
@@ -192,13 +192,13 @@
         "in_stock": false
       },
       "Intersport|JH6206": {
-        "price": 12319.0,
+        "price": 14079.0,
         "currency": "RSD",
         "store_url": "https://www.intersport.rs/patike-za-trcanje/muske-patike-za-trcanje-adidas-adizero-evo-sl-w.html",
         "in_stock": true
       },
       "Intersport|KI9874": {
-        "price": 12319.0,
+        "price": 14079.0,
         "currency": "RSD",
         "store_url": "https://www.intersport.rs/patike-za-trcanje/muske-patike-adidas-adizero-evo-sl-m.html",
         "in_stock": true
@@ -276,7 +276,7 @@
         "in_stock": true
       },
       "Trendmaker|JH6206": {
-        "price": 12319.0,
+        "price": 14079.0,
         "currency": "RSD",
         "store_url": "https://www.trendmaker.rs/patike-za-trcanje/muske-patike-za-trcanje-adidas-adizero-evo-sl-m.html",
         "in_stock": true
@@ -288,13 +288,13 @@
         "in_stock": true
       },
       "Intersport|JP7149": {
-        "price": 14159.0,
+        "price": 17699.0,
         "currency": "RSD",
         "store_url": "https://www.intersport.rs/patike-za-trcanje/muske-patike-za-trcanje-adidas-adizero-evo-sl-m.html",
         "in_stock": true
       },
       "Run'n'more|KI4542": {
-        "price": 17599.0,
+        "price": 13999.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69817342-adidas-patike-adizero-evo-sl",
         "in_stock": true
@@ -383,7 +383,7 @@
         "in_stock": true
       },
       "N Sport|312123-19": {
-        "price": 12959.0,
+        "price": 15119.0,
         "currency": "RSD",
         "store_url": "https://www.n-sport.net/patike-za-trcanje/muske-patike-za-trcanje-puma-deviate-nitro-4-2.html",
         "in_stock": true
@@ -472,7 +472,7 @@
         "in_stock": false
       },
       "Buzz|IR7550-030": {
-        "price": 17099.0,
+        "price": 18999.0,
         "currency": "RSD",
         "store_url": "https://www.buzzsneakers.rs/patike/363265-nike-patike-vomero-plus",
         "in_stock": true
@@ -674,7 +674,7 @@
         "in_stock": true
       },
       "Intersport|IM8203-001": {
-        "price": 19799.0,
+        "price": 23099.0,
         "currency": "RSD",
         "store_url": "https://www.intersport.rs/patike-za-trcanje/muske-patike-za-trcanje-nike-zoomx-vaporfly-next-4-fk.html",
         "in_stock": true
@@ -769,7 +769,7 @@
         "in_stock": false
       },
       "Run'n'more|IW2349-001": {
-        "price": 19499.0,
+        "price": 14999.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69818728-nike-patike-air-zoom-pegasus-42",
         "in_stock": true
@@ -875,6 +875,12 @@
         "currency": "RSD",
         "store_url": "https://www.djaksport.com/nike-patike-air-zoom-pegasus-42-za-muskarce-ib1873-007",
         "in_stock": true
+      },
+      "Run'n'more|IB1873-001": {
+        "price": 17999.0,
+        "currency": "RSD",
+        "store_url": "https://www.runnmore.com/patike/69874547-nike-patike-air-zoom-pegasus-42",
+        "in_stock": true
       }
     }
   },
@@ -960,7 +966,7 @@
         "in_stock": false
       },
       "Run'n'more|FN8454-404": {
-        "price": 21999.0,
+        "price": 16999.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69813452-nike-patike-zoom-fly-6",
         "in_stock": true
@@ -975,6 +981,12 @@
         "price": 21999.0,
         "currency": "RSD",
         "store_url": "https://www.djaksport.com/nike-patike-zoom-fly-6-rsg-za-muskarce-iq0666-500",
+        "in_stock": true
+      },
+      "Run'n'more|FN8454-007": {
+        "price": 21999.0,
+        "currency": "RSD",
+        "store_url": "https://www.runnmore.com/patike/69874542-nike-patike-zoom-fly-6",
         "in_stock": true
       }
     }
@@ -1087,7 +1099,7 @@
         "in_stock": false
       },
       "Run'n'more|1168724-BNNN": {
-        "price": 29999.0,
+        "price": 21999.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69867742-hoka-patike-rocket-x-3",
         "in_stock": true
@@ -1134,7 +1146,7 @@
         "in_stock": false
       },
       "Run'n'more|1168720-CRYV": {
-        "price": 23999.0,
+        "price": 17999.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69867717-hoka-patike-mach-x-3",
         "in_stock": true
@@ -1175,7 +1187,7 @@
         "in_stock": false
       },
       "Run'n'more|1171927-CRBN": {
-        "price": 32999.0,
+        "price": 22999.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69867727-hoka-patike-cielo-x13-0",
         "in_stock": true
@@ -1249,7 +1261,7 @@
     "in_stock": true
   },
   "https://www.amazon.de/dp/B0DN3TBCGX": {
-    "price": 133.98,
+    "price": 133.97,
     "currency": "EUR",
     "name": "HOKA Herren Laufschuhe",
     "in_stock": true
@@ -1288,7 +1300,7 @@
         "in_stock": false
       },
       "Run'n'more|J1GC262651": {
-        "price": 21999.0,
+        "price": 16999.0,
         "currency": "RSD",
         "store_url": "https://www.runnmore.com/patike/69865045-mizuno-patike-wave-skyrise-7",
         "in_stock": true
@@ -1380,13 +1392,13 @@
     "in_stock": true
   },
   "https://www.fashionandfriends.com/rs/levis-512-slim-taper-muske-farmerke-lv28833-1561/": {
-    "price": 11592.0,
+    "price": 10143.0,
     "currency": "RSD",
     "name": "Levis - 512 slim taper muške farmerke",
     "in_stock": true
   },
   "https://www.fashionandfriends.com/rs/levis-512-muske-farmerke-lv28833-1262/": {
-    "price": 9093.0,
+    "price": 6495.0,
     "currency": "RSD",
     "name": "Levis - 512 muške farmerke",
     "in_stock": true
@@ -1434,7 +1446,7 @@
     "in_stock": false
   },
   "https://www.fashionandfriends.com/rs/levis-502-muske-farmerke-lv29507-1417/": {
-    "price": 10392.0,
+    "price": 9093.0,
     "currency": "RSD",
     "name": "Levis - 502 muške farmerke",
     "in_stock": true
@@ -1446,7 +1458,7 @@
     "in_stock": true
   },
   "https://www.fashionandfriends.com/rs/levis-502-muske-farmerke-lv29507-1420/": {
-    "price": 9093.0,
+    "price": 6495.0,
     "currency": "RSD",
     "name": "Levis - 502 muške farmerke",
     "in_stock": true
@@ -1476,7 +1488,7 @@
     "in_stock": true
   },
   "https://www.fashionandfriends.com/rs/levis-502-taper-muske-farmerke-lv29507-1888/": {
-    "price": 15192.0,
+    "price": 13293.0,
     "currency": "RSD",
     "name": "Levis - 502 Taper muške farmerke",
     "in_stock": true
